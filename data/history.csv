@@ -11099,3 +11099,557 @@ date,item_id,item,source,level,state,regular,midgrade,premium,diesel,regular_yes
 2026-11-29,WY,Wyoming,aaa_states,state,WY,3.5895,3.9197,4.2075,5.6949,,,,,,2026-11-29
 2026-11-29,WY-casper,"Casper, WY",aaa_wy,metro,WY,3.2504,3.6237,3.9831,5.5337,3.2767,3.4424,4.0923,2.3697,3.3409,2026-11-29
 2026-11-29,WY-cheyenne,"Cheyenne, WY",aaa_wy,metro,WY,3.1126,3.4454,3.7163,5.4026,3.1163,3.2940,4.2193,2.5890,3.5783,2026-11-29
+2026-11-30,AK,Alaska,aaa_states,state,AK,4.1299,4.3222,4.6147,5.8532,,,,,,2026-11-30
+2026-11-30,AK-anchorage,"Anchorage, AK",aaa_ak,metro,AK,3.9231,4.2028,4.5173,5.7660,3.9226,4.0772,4.6228,3.6721,3.9506,2026-11-30
+2026-11-30,AK-fairbanks,"Fairbanks, AK",aaa_ak,metro,AK,4.1728,4.5279,4.8798,5.9276,4.1529,4.2457,4.8211,3.6201,4.1290,2026-11-30
+2026-11-30,AK-juneau,"Juneau, AK",aaa_ak,metro,AK,4.3719,4.5023,4.5940,6.1830,4.4660,4.4090,4.7260,3.7061,4.4540,2026-11-30
+2026-11-30,AL,Alabama,aaa_states,state,AL,3.1870,3.6416,4.0618,5.3335,,,,,,2026-11-30
+2026-11-30,AL-anniston-oxford,"Anniston-Oxford, AL",aaa_al,metro,AL,3.1175,3.4809,3.9166,5.1159,3.1147,3.2488,3.7085,2.6309,3.3027,2026-11-30
+2026-11-30,AL-auburn,"Auburn, AL",aaa_al,metro,AL,3.1175,3.4605,3.9633,5.1618,3.1442,3.2131,3.7459,2.6553,3.4040,2026-11-30
+2026-11-30,AL-birmingham,"Birmingham, AL",aaa_al,metro,AL,3.2221,3.6882,4.1211,5.3696,3.2352,3.3518,3.7648,2.6707,3.4782,2026-11-30
+2026-11-30,AL-daphne-fairhope-foley,"Daphne-Fairhope-Foley, AL",aaa_al,metro,AL,3.0423,3.4872,3.8939,5.1965,3.0487,3.1552,3.6481,2.6371,3.4377,2026-11-30
+2026-11-30,AL-decatur,"Decatur, AL",aaa_al,metro,AL,3.1781,3.6024,4.0044,5.2840,3.1835,3.2990,3.6954,2.6130,3.3672,2026-11-30
+2026-11-30,AL-dothan,"Dothan, AL",aaa_al,metro,AL,3.1173,3.5009,4.0172,5.4818,3.1367,3.2709,3.7682,2.7159,3.6306,2026-11-30
+2026-11-30,AL-florence-muscle-shoals,"Florence-Muscle Shoals, AL",aaa_al,metro,AL,3.0769,3.4832,3.8477,5.4263,3.0925,3.1984,3.7042,2.6811,3.3550,2026-11-30
+2026-11-30,AL-gadsden,"Gadsden, AL",aaa_al,metro,AL,3.0446,3.6660,4.0522,5.2655,3.0607,3.2124,3.6739,2.5607,3.3147,2026-11-30
+2026-11-30,AL-huntsville,"Huntsville, AL",aaa_al,metro,AL,3.1581,3.6288,3.9900,5.4153,3.1863,3.3101,3.7540,2.6689,3.4379,2026-11-30
+2026-11-30,AL-mobile,"Mobile, AL",aaa_al,metro,AL,3.0998,3.5672,4.0103,5.1564,3.1063,3.1696,3.6635,2.5941,3.4508,2026-11-30
+2026-11-30,AL-montgomery,"Montgomery, AL",aaa_al,metro,AL,3.2432,3.7613,4.1911,5.3373,3.2490,3.3344,3.8039,2.6688,3.4143,2026-11-30
+2026-11-30,AL-russell-county,"Russell County, AL",aaa_al,metro,AL,3.2509,3.7917,4.2890,5.4328,3.2598,3.3478,3.8167,2.7464,3.5423,2026-11-30
+2026-11-30,AL-tuscaloosa,"Tuscaloosa, AL",aaa_al,metro,AL,3.1040,3.5564,3.9568,5.3398,3.1288,3.2350,3.7577,2.6195,3.3950,2026-11-30
+2026-11-30,AR,Arkansas,aaa_states,state,AR,3.1096,3.5707,3.9727,5.1921,,,,,,2026-11-30
+2026-11-30,AR-fayetteville-springdale-rogers,"Fayetteville-Springdale-Rogers, AR",aaa_ar,metro,AR,2.9284,3.3077,3.6337,5.1617,2.9480,3.0987,3.7908,2.6262,3.4579,2026-11-30
+2026-11-30,AR-fort-smith-ar-only,"Fort Smith (AR only), AR",aaa_ar,metro,AR,3.1477,3.6153,3.9820,5.2677,3.1650,3.3305,3.8705,2.4838,3.3954,2026-11-30
+2026-11-30,AR-hot-springs,"Hot Springs, AR",aaa_ar,metro,AR,2.9029,3.4974,3.9429,5.2126,2.8921,3.0161,3.5529,2.4981,3.3727,2026-11-30
+2026-11-30,AR-jonesboro,"Jonesboro, AR",aaa_ar,metro,AR,3.0734,3.4214,3.8510,5.2484,3.0881,3.2524,3.7067,2.5820,3.4329,2026-11-30
+2026-11-30,AR-little-rock-north-little-rock,"Little Rock-North Little Rock, AR",aaa_ar,metro,AR,2.9952,3.5049,3.8671,5.0468,2.9910,3.1557,3.7271,2.4990,3.3736,2026-11-30
+2026-11-30,AR-pine-bluff,"Pine Bluff, AR",aaa_ar,metro,AR,3.2455,3.7740,4.1640,5.1643,3.2568,3.3974,3.8459,2.6301,3.4196,2026-11-30
+2026-11-30,AR-texarkana-ar-only,"Texarkana (AR only), AR",aaa_ar,metro,AR,3.2119,3.7626,4.1582,4.9635,3.2209,3.4749,3.8185,2.6365,3.4010,2026-11-30
+2026-11-30,AR-west-memphis,"West Memphis, AR",aaa_ar,metro,AR,3.2321,3.6503,4.1861,5.2777,3.2132,3.3087,3.8325,2.5613,3.5863,2026-11-30
+2026-11-30,AZ,Arizona,aaa_states,state,AZ,3.7458,4.0944,4.4420,5.8293,,,,,,2026-11-30
+2026-11-30,AZ-east-valley,"East Valley, AZ",aaa_az,metro,AZ,3.7814,4.1860,4.5044,5.8425,3.7984,3.9392,4.5680,3.5158,3.6546,2026-11-30
+2026-11-30,AZ-flagstaff,"Flagstaff, AZ",aaa_az,metro,AZ,3.9392,4.2539,4.5907,5.9345,3.9601,4.0572,4.7201,3.2459,3.8163,2026-11-30
+2026-11-30,AZ-glendale,"Glendale, AZ",aaa_az,metro,AZ,3.5788,4.0130,4.3260,5.7974,3.5961,3.8065,4.3895,3.4198,3.6241,2026-11-30
+2026-11-30,AZ-lake-havasu-kingman,"Lake Havasu-Kingman, AZ",aaa_az,metro,AZ,3.9274,4.1564,4.5531,5.9322,3.9334,4.1460,4.6608,3.1916,3.8267,2026-11-30
+2026-11-30,AZ-peoria,"Peoria, AZ",aaa_az,metro,AZ,3.6192,4.0421,4.3962,5.9261,3.6423,3.8267,4.3625,3.4072,3.6572,2026-11-30
+2026-11-30,AZ-phoenix-mesa,"Phoenix-Mesa, AZ",aaa_az,metro,AZ,3.7065,4.0972,4.4388,5.8241,3.7133,3.8703,4.4344,3.4502,3.6481,2026-11-30
+2026-11-30,AZ-phoenix-proper,"Phoenix Proper, AZ",aaa_az,metro,AZ,3.6747,4.0363,4.3755,5.8360,3.6795,3.8485,4.4150,3.4499,3.6245,2026-11-30
+2026-11-30,AZ-pima-county,"Pima County, AZ",aaa_az,metro,AZ,3.5007,3.8435,4.1862,5.7879,3.5098,3.6145,4.1913,3.0309,3.5469,2026-11-30
+2026-11-30,AZ-prescott,"Prescott, AZ",aaa_az,metro,AZ,4.2204,4.5469,4.8986,5.9962,4.2323,4.3662,4.6874,3.1552,3.6281,2026-11-30
+2026-11-30,AZ-scottsdale,"Scottsdale, AZ",aaa_az,metro,AZ,4.0871,4.4862,4.8238,5.9876,4.0878,4.1955,4.7134,3.6119,3.7887,2026-11-30
+2026-11-30,AZ-sierra-vista-douglas,"Sierra Vista-Douglas, AZ",aaa_az,metro,AZ,3.6334,3.9553,4.3276,5.6158,3.6499,3.7711,4.2986,3.0820,3.6413,2026-11-30
+2026-11-30,AZ-tucson,"Tucson, AZ",aaa_az,metro,AZ,3.4795,3.8242,4.1654,5.7748,3.4875,3.5971,4.1840,3.0416,3.5531,2026-11-30
+2026-11-30,AZ-west-valley,"West Valley, AZ",aaa_az,metro,AZ,3.5798,4.0145,4.3378,5.8459,3.6005,3.7911,4.3611,3.3996,3.6134,2026-11-30
+2026-11-30,AZ-yuma,"Yuma, AZ",aaa_az,metro,AZ,3.8718,4.2306,4.6078,5.7432,3.8702,3.9548,4.5522,3.1685,3.7237,2026-11-30
+2026-11-30,CA,California,aaa_states,state,CA,5.3650,5.5864,5.7946,7.5659,,,,,,2026-11-30
+2026-11-30,CA-bakersfield,"Bakersfield, CA",aaa_ca,metro,CA,5.6065,5.7973,6.0213,7.6267,5.5715,5.6807,6.0873,4.5283,5.1353,2026-11-30
+2026-11-30,CA-chico-paradise,"Chico-Paradise, CA",aaa_ca,metro,CA,5.1664,5.3178,5.5590,7.3078,5.1790,5.2848,5.7549,4.2461,4.8572,2026-11-30
+2026-11-30,CA-el-centro,"El Centro, CA",aaa_ca,metro,CA,5.1323,5.3524,5.6450,7.5809,5.1834,5.3098,5.7432,4.3996,4.9916,2026-11-30
+2026-11-30,CA-fresno,"Fresno, CA",aaa_ca,metro,CA,5.3237,5.5343,5.7913,7.5975,5.3234,5.4224,5.8635,4.4473,5.1563,2026-11-30
+2026-11-30,CA-hanford-corcoran,"Hanford-Corcoran, CA",aaa_ca,metro,CA,5.2508,5.6121,5.8084,7.6268,5.2630,5.3392,5.8378,4.3261,4.9842,2026-11-30
+2026-11-30,CA-los-angeles-long-beach,"Los Angeles-Long Beach, CA",aaa_ca,metro,CA,5.4113,5.6386,5.8317,7.7414,5.4140,5.5127,5.9963,4.7173,5.1440,2026-11-30
+2026-11-30,CA-madera-chowchilla,"Madera-Chowchilla, CA",aaa_ca,metro,CA,5.2888,5.5929,5.7843,7.5768,5.3138,5.4166,5.8752,4.4737,5.1415,2026-11-30
+2026-11-30,CA-merced,"Merced, CA",aaa_ca,metro,CA,5.2749,5.5988,5.8220,7.7190,5.2741,5.3736,5.8963,4.3458,5.0467,2026-11-30
+2026-11-30,CA-modesto,"Modesto, CA",aaa_ca,metro,CA,5.2019,5.4126,5.6990,7.5044,5.2007,5.2933,5.7260,4.2410,5.0405,2026-11-30
+2026-11-30,CA-napa,"Napa, CA",aaa_ca,metro,CA,5.5680,5.7053,5.8773,7.2110,5.5846,5.6090,5.9502,4.6503,5.2277,2026-11-30
+2026-11-30,CA-oakland,"Oakland, CA",aaa_ca,metro,CA,5.4064,5.6451,5.8559,7.6082,5.4070,5.5015,5.9418,4.4631,5.2045,2026-11-30
+2026-11-30,CA-orange-county,"Orange County, CA",aaa_ca,metro,CA,5.2980,5.5105,5.6887,7.5625,5.3037,5.3852,5.8782,4.6525,5.0167,2026-11-30
+2026-11-30,CA-redding,"Redding, CA",aaa_ca,metro,CA,5.1489,5.2881,5.4377,7.3426,5.1485,5.2264,5.7363,4.2738,4.8994,2026-11-30
+2026-11-30,CA-riverside,"Riverside, CA",aaa_ca,metro,CA,5.1631,5.4025,5.6002,7.4204,5.1702,5.2784,5.7934,4.5544,5.0390,2026-11-30
+2026-11-30,CA-sacramento,"Sacramento, CA",aaa_ca,metro,CA,5.3122,5.5555,5.7740,7.4576,5.3197,5.4153,5.8692,4.4011,5.1310,2026-11-30
+2026-11-30,CA-salinas,"Salinas, CA",aaa_ca,metro,CA,5.4812,5.6537,5.8895,7.7603,5.5313,5.6439,6.0488,4.5488,5.3953,2026-11-30
+2026-11-30,CA-san-bernardino,"San Bernardino, CA",aaa_ca,metro,CA,5.2357,5.4277,5.6653,7.4602,5.2317,5.3305,5.8290,4.5566,5.0375,2026-11-30
+2026-11-30,CA-san-diego,"San Diego, CA",aaa_ca,metro,CA,5.4685,5.7028,5.8983,7.6109,5.4809,5.5924,6.0175,4.7377,5.0548,2026-11-30
+2026-11-30,CA-san-francisco,"San Francisco, CA",aaa_ca,metro,CA,5.5210,5.6949,5.8892,7.5630,5.5181,5.6047,5.9747,4.5656,5.2862,2026-11-30
+2026-11-30,CA-san-jose,"San Jose, CA",aaa_ca,metro,CA,5.3904,5.6257,5.8268,7.5494,5.3919,5.4779,5.8763,4.3680,5.1739,2026-11-30
+2026-11-30,CA-san-luis-obispo-atascadero-paso-robles,"San Luis Obispo-Atascadero-Paso Robles, CA",aaa_ca,metro,CA,5.5324,5.7683,5.9603,7.6050,5.5428,5.6511,6.1507,4.7579,5.4044,2026-11-30
+2026-11-30,CA-san-rafael,"San Rafael, CA",aaa_ca,metro,CA,5.4488,5.6485,5.8994,7.3635,5.4409,5.5325,5.8902,4.5459,5.3014,2026-11-30
+2026-11-30,CA-santa-barbara-santa-maria-lompoc,"Santa Barbara-Santa Maria-Lompoc, CA",aaa_ca,metro,CA,5.4264,5.5881,5.8066,7.7250,5.4307,5.5627,6.0227,4.6538,5.1159,2026-11-30
+2026-11-30,CA-santa-cruz-watsonville,"Santa Cruz-Watsonville, CA",aaa_ca,metro,CA,5.4470,5.7728,5.9274,7.9042,5.4452,5.5109,5.9641,4.5099,5.1962,2026-11-30
+2026-11-30,CA-santa-rosa,"Santa Rosa, CA",aaa_ca,metro,CA,5.5463,5.7090,5.9328,7.4861,5.5543,5.6641,6.0361,4.5656,5.2659,2026-11-30
+2026-11-30,CA-stockton-lodi,"Stockton-Lodi, CA",aaa_ca,metro,CA,5.1580,5.3848,5.6174,7.3778,5.1628,5.2805,5.7508,4.2596,5.0335,2026-11-30
+2026-11-30,CA-vallejo-fairfield,"Vallejo-Fairfield, CA",aaa_ca,metro,CA,5.2618,5.5059,5.7078,7.4279,5.2754,5.3750,5.8151,4.3901,5.1392,2026-11-30
+2026-11-30,CA-ventura,"Ventura, CA",aaa_ca,metro,CA,5.3747,5.6183,5.8026,7.6622,5.3737,5.4815,5.9353,4.6668,5.2123,2026-11-30
+2026-11-30,CA-visalia-tulare-porterville,"Visalia-Tulare-Porterville, CA",aaa_ca,metro,CA,5.2734,5.4636,5.6886,7.3711,5.2859,5.4392,5.8300,4.4375,5.0542,2026-11-30
+2026-11-30,CA-yolo,"Yolo, CA",aaa_ca,metro,CA,5.2474,5.4130,5.6274,7.3383,5.2713,5.3964,5.8660,4.3804,5.0713,2026-11-30
+2026-11-30,CA-yuba-city,"Yuba City, CA",aaa_ca,metro,CA,5.0888,5.4438,5.6017,7.4375,5.0698,5.1777,5.6366,4.1262,4.9574,2026-11-30
+2026-11-30,CO,Colorado,aaa_states,state,CO,3.2222,3.5757,3.8917,5.3639,,,,,,2026-11-30
+2026-11-30,CO-boulder-longmont,"Boulder-Longmont, CO",aaa_co,metro,CO,3.2452,3.6838,3.9837,5.5146,3.2693,3.4247,4.3489,2.6451,3.4951,2026-11-30
+2026-11-30,CO-colorado-springs,"Colorado Springs, CO",aaa_co,metro,CO,2.9359,3.2913,3.6327,5.1652,2.9508,3.0961,4.2110,2.3692,3.3677,2026-11-30
+2026-11-30,CO-denver,"Denver, CO",aaa_co,metro,CO,2.9976,3.4058,3.7212,5.2257,3.0238,3.1729,4.2299,2.4271,3.3757,2026-11-30
+2026-11-30,CO-durango,"Durango, CO",aaa_co,metro,CO,3.7669,4.0079,4.3220,5.6333,3.7671,4.0447,4.6373,2.9057,3.7010,2026-11-30
+2026-11-30,CO-fort-collins-loveland,"Fort Collins-Loveland, CO",aaa_co,metro,CO,3.2595,3.6110,3.9620,5.2737,3.2701,3.4030,4.3328,2.5804,3.3908,2026-11-30
+2026-11-30,CO-glenwood-springs,"Glenwood Springs, CO",aaa_co,metro,CO,4.4035,4.8040,5.0323,6.3347,4.3740,4.4920,4.7690,2.5970,3.9490,2026-11-30
+2026-11-30,CO-grand-junction-co-only,"Grand Junction (CO only), CO",aaa_co,metro,CO,3.6045,3.9519,4.3006,5.8223,3.6210,3.7899,4.3984,2.9105,3.6827,2026-11-30
+2026-11-30,CO-greeley,"Greeley, CO",aaa_co,metro,CO,2.9235,3.2830,3.5923,4.9642,2.9281,3.0812,4.1535,2.3492,3.3002,2026-11-30
+2026-11-30,CO-pueblo,"Pueblo, CO",aaa_co,metro,CO,3.1612,3.5879,3.9275,5.1840,3.1832,3.3001,4.1681,2.5694,3.4340,2026-11-30
+2026-11-30,CO-vail,"Vail, CO",aaa_co,metro,CO,3.9940,4.3790,4.6840,5.8523,3.9717,4.1750,4.7226,3.3045,3.8519,2026-11-30
+2026-11-30,CT,Connecticut,aaa_states,state,CT,3.8007,4.4757,4.8912,5.9956,,,,,,2026-11-30
+2026-11-30,CT-bridgeport,"Bridgeport, CT",aaa_ct,metro,CT,3.9001,4.5819,4.9969,6.0543,3.9098,3.9954,4.3515,3.1820,3.9069,2026-11-30
+2026-11-30,CT-hartford,"Hartford, CT",aaa_ct,metro,CT,3.7740,4.4674,4.9135,6.0111,3.7763,3.8728,4.2392,3.0606,3.8261,2026-11-30
+2026-11-30,CT-lower-fairfield-county,"Lower Fairfield County, CT",aaa_ct,metro,CT,3.8437,4.5169,4.9036,6.0558,3.8650,3.9396,4.3059,3.1626,3.9168,2026-11-30
+2026-11-30,CT-new-haven-meriden,"New Haven-Meriden, CT",aaa_ct,metro,CT,3.7653,4.4299,4.8046,5.9724,3.7727,3.8685,4.2128,3.0434,3.8364,2026-11-30
+2026-11-30,CT-new-london-norwich-ct-only,"New London-Norwich (CT only), CT",aaa_ct,metro,CT,3.7923,4.4414,4.8554,5.9563,3.8068,3.8714,4.2377,3.0444,3.8178,2026-11-30
+2026-11-30,CT-windham,"Windham, CT",aaa_ct,metro,CT,3.8133,4.4635,4.7553,5.9466,3.8297,3.9277,4.3482,3.0970,3.8396,2026-11-30
+2026-11-30,DC,District of Columbia,aaa_states,state,DC,4.0204,4.7251,5.0353,6.2531,,,,,,2026-11-30
+2026-11-30,DC-washington-dc-only,"Washington (DC only), DC",aaa_dc,metro,DC,4.0204,4.7251,5.0353,6.2531,4.0150,4.0508,4.3102,3.2179,3.8646,2026-11-30
+2026-11-30,DC-washington-entire-metro-average,"Washington (Entire Metro Average), DC",aaa_dc,metro,DC,3.6695,4.2406,4.6101,5.9408,3.6827,3.7662,4.1044,2.9429,3.7884,2026-11-30
+2026-11-30,DE,Delaware,aaa_states,state,DE,3.5085,4.1054,4.3745,5.7813,,,,,,2026-11-30
+2026-11-30,DE-dover,"Dover, DE",aaa_de,metro,DE,3.4857,3.9481,4.1975,5.7832,3.4879,3.6175,3.9621,2.9925,3.7962,2026-11-30
+2026-11-30,DE-milford-seaford,"Milford-Seaford, DE",aaa_de,metro,DE,3.4840,3.9016,4.2330,5.7579,3.4838,3.6040,3.9341,2.9887,3.7787,2026-11-30
+2026-11-30,DE-wilmington-newark-de-only,"Wilmington-Newark (DE only), DE",aaa_de,metro,DE,3.5316,4.2372,4.4960,5.7946,3.5370,3.6730,3.9845,2.9608,3.8017,2026-11-30
+2026-11-30,EIA-US,United States (EIA weekly),eia_gasdiesel,eia,,3.6420,,,5.6950,,3.8050,,3.0610,3.8310,2026-11-23
+2026-11-30,EIA-boston,Boston (EIA weekly),eia_gasdiesel,eia,MA,3.7410,,,,,3.8850,,2.9910,,2026-11-23
+2026-11-30,EIA-california,California (EIA weekly),eia_gasdiesel,eia,CA,5.2740,,,7.4360,,5.3870,,4.4040,4.9830,2026-11-23
+2026-11-30,EIA-central-atlantic-padd1b,Central Atlantic (PADD1B) (EIA weekly),eia_gasdiesel,eia,,3.9500,,,6.1460,,4.0640,,3.1220,4.0100,2026-11-23
+2026-11-30,EIA-chicago,Chicago (EIA weekly),eia_gasdiesel,eia,IL,3.9530,,,,,4.1930,,3.3310,,2026-11-23
+2026-11-30,EIA-cleveland,Cleveland (EIA weekly),eia_gasdiesel,eia,OH,3.1240,,,,,3.4450,,2.9210,,2026-11-23
+2026-11-30,EIA-colorado,Colorado (EIA weekly),eia_gasdiesel,eia,CO,3.2750,,,,,3.5130,,2.5290,,2026-11-23
+2026-11-30,EIA-denver,Denver (EIA weekly),eia_gasdiesel,eia,CO,3.1170,,,,,3.3440,,2.4500,,2026-11-23
+2026-11-30,EIA-east-coast-padd1,East Coast (PADD1) (EIA weekly),eia_gasdiesel,eia,,3.5820,,,5.6190,,3.7070,,2.9850,3.8620,2026-11-23
+2026-11-30,EIA-florida,Florida (EIA weekly),eia_gasdiesel,eia,FL,3.3910,,,,,3.5250,,3.0540,,2026-11-23
+2026-11-30,EIA-gulf-coast-padd3,Gulf Coast (PADD3) (EIA weekly),eia_gasdiesel,eia,,3.1250,,,5.2940,,3.2930,,2.6430,3.4590,2026-11-23
+2026-11-30,EIA-houston,Houston (EIA weekly),eia_gasdiesel,eia,TX,3.1120,,,,,3.2980,,2.5040,,2026-11-23
+2026-11-30,EIA-los-angeles,Los Angeles (EIA weekly),eia_gasdiesel,eia,CA,5.2080,,,,,5.3870,,4.4480,,2026-11-23
+2026-11-30,EIA-lower-atlantic-padd1c,Lower Atlantic (PADD1C) (EIA weekly),eia_gasdiesel,eia,,3.3050,,,5.3780,,3.4360,,2.8960,3.7890,2026-11-23
+2026-11-30,EIA-massachusetts,Massachusetts (EIA weekly),eia_gasdiesel,eia,MA,3.7240,,,,,3.8720,,3.0060,,2026-11-23
+2026-11-30,EIA-miami,Miami (EIA weekly),eia_gasdiesel,eia,FL,3.4630,,,,,3.6290,,3.0860,,2026-11-23
+2026-11-30,EIA-midwest-padd2,Midwest (PADD2) (EIA weekly),eia_gasdiesel,eia,,3.3800,,,5.6710,,3.6040,,2.8580,3.8500,2026-11-23
+2026-11-30,EIA-minnesota,Minnesota (EIA weekly),eia_gasdiesel,eia,MN,3.4230,,,,,3.6080,,2.9380,,2026-11-23
+2026-11-30,EIA-new-england-padd1a,New England (PADD1A) (EIA weekly),eia_gasdiesel,eia,,3.7780,,,6.0640,,3.9080,,2.9960,4.0570,2026-11-23
+2026-11-30,EIA-new-york,New York (EIA weekly),eia_gasdiesel,eia,NY,3.9720,,,,,4.0630,,3.0590,,2026-11-23
+2026-11-30,EIA-new-york-city,New York City (EIA weekly),eia_gasdiesel,eia,NY,3.8470,,,,,3.9600,,2.9890,,2026-11-23
+2026-11-30,EIA-ohio,Ohio (EIA weekly),eia_gasdiesel,eia,OH,3.0320,,,,,3.3960,,2.8120,,2026-11-23
+2026-11-30,EIA-rocky-mountain-padd4,Rocky Mountain (PADD4) (EIA weekly),eia_gasdiesel,eia,,3.5020,,,5.7720,,3.6960,,2.8720,3.7230,2026-11-23
+2026-11-30,EIA-san-francisco,San Francisco (EIA weekly),eia_gasdiesel,eia,CA,5.2640,,,,,5.2890,,4.3710,,2026-11-23
+2026-11-30,EIA-seattle,Seattle (EIA weekly),eia_gasdiesel,eia,WA,4.7680,,,,,4.8940,,4.2910,,2026-11-23
+2026-11-30,EIA-texas,Texas (EIA weekly),eia_gasdiesel,eia,TX,3.0330,,,,,3.2160,,2.6530,,2026-11-23
+2026-11-30,EIA-washington,Washington (EIA weekly),eia_gasdiesel,eia,WA,4.6030,,,,,4.7140,,4.0390,,2026-11-23
+2026-11-30,EIA-west-coast-less-california,West Coast less California (EIA weekly),eia_gasdiesel,eia,,4.2720,,,6.0790,,4.4050,,3.7020,4.1080,2026-11-23
+2026-11-30,EIA-west-coast-padd5,West Coast (PADD5) (EIA weekly),eia_gasdiesel,eia,,4.8050,,,6.7090,,4.9330,,4.0700,4.5140,2026-11-23
+2026-11-30,FL,Florida,aaa_states,state,FL,3.3271,3.7848,4.1297,5.4534,,,,,,2026-11-30
+2026-11-30,FL-bradenton-sarasota-venice,"Bradenton-Sarasota-Venice, FL",aaa_fl,metro,FL,3.2614,3.7374,4.0677,5.3561,3.2753,3.4390,3.8447,3.0299,3.7587,2026-11-30
+2026-11-30,FL-crestview-fort-walton-beach,"Crestview-Fort Walton Beach, FL",aaa_fl,metro,FL,3.0513,3.4925,3.9120,5.1147,3.0434,3.1490,3.7267,2.6396,3.4549,2026-11-30
+2026-11-30,FL-daytona-beach,"Daytona Beach, FL",aaa_fl,metro,FL,3.4188,3.8833,4.2369,5.5410,3.4210,3.5295,3.9519,3.1021,3.7722,2026-11-30
+2026-11-30,FL-fort-lauderdale,"Fort Lauderdale, FL",aaa_fl,metro,FL,3.4184,3.9010,4.1909,5.6332,3.4271,3.5417,3.9980,3.0244,3.7293,2026-11-30
+2026-11-30,FL-fort-myers-cape-coral,"Fort Myers-Cape Coral, FL",aaa_fl,metro,FL,3.2487,3.7304,4.0492,5.4142,3.2564,3.4257,3.8471,3.0480,3.7796,2026-11-30
+2026-11-30,FL-gainesville,"Gainesville, FL",aaa_fl,metro,FL,3.5550,4.0474,4.4821,5.7035,3.5602,3.6892,4.0586,3.0724,3.7341,2026-11-30
+2026-11-30,FL-homosassa-springs,"Homosassa Springs, FL",aaa_fl,metro,FL,3.2561,3.6712,4.0410,5.3345,3.2768,3.4494,3.9771,3.0223,3.7432,2026-11-30
+2026-11-30,FL-jacksonville,"Jacksonville, FL",aaa_fl,metro,FL,3.2962,3.7482,4.1248,5.3610,3.3074,3.4312,3.9202,3.0457,3.7495,2026-11-30
+2026-11-30,FL-lakeland-winter-haven,"Lakeland-Winter Haven, FL",aaa_fl,metro,FL,3.2807,3.7017,4.0960,5.4203,3.2917,3.4334,3.8881,3.0275,3.7409,2026-11-30
+2026-11-30,FL-melbourne-titusville,"Melbourne-Titusville, FL",aaa_fl,metro,FL,3.2348,3.6986,4.0792,5.4833,3.2499,3.3704,3.8820,3.0246,3.7664,2026-11-30
+2026-11-30,FL-miami,"Miami, FL",aaa_fl,metro,FL,3.4458,3.9222,4.1489,5.5097,3.4471,3.5382,3.9948,3.0030,3.6487,2026-11-30
+2026-11-30,FL-naples,"Naples, FL",aaa_fl,metro,FL,3.4141,3.9066,4.2170,5.4536,3.4150,3.5333,3.9782,3.1267,3.8231,2026-11-30
+2026-11-30,FL-ocala,"Ocala, FL",aaa_fl,metro,FL,3.3124,3.7521,4.1313,5.4748,3.3208,3.4137,3.9480,3.0646,3.7418,2026-11-30
+2026-11-30,FL-orlando,"Orlando, FL",aaa_fl,metro,FL,3.3174,3.7516,4.0874,5.5065,3.3216,3.4709,3.9054,3.0764,3.7633,2026-11-30
+2026-11-30,FL-panama-city,"Panama City, FL",aaa_fl,metro,FL,3.0523,3.5044,3.9482,5.1742,3.0595,3.1191,3.6963,2.6547,3.4722,2026-11-30
+2026-11-30,FL-pensacola,"Pensacola, FL",aaa_fl,metro,FL,3.0685,3.4987,3.8915,5.1036,3.0609,3.1329,3.6752,2.6866,3.4368,2026-11-30
+2026-11-30,FL-port-st-lucie,"Port St. Lucie, FL",aaa_fl,metro,FL,3.3153,3.7551,4.1369,5.5426,3.3174,3.4207,3.9148,3.0707,3.7674,2026-11-30
+2026-11-30,FL-punta-gorda,"Punta Gorda, FL",aaa_fl,metro,FL,3.2023,3.7057,4.0369,5.3390,3.2262,3.3963,3.8495,2.9688,3.7285,2026-11-30
+2026-11-30,FL-sebastian-vero-beach,"Sebastian-Vero Beach, FL",aaa_fl,metro,FL,3.2990,3.7800,4.2457,5.5462,3.3286,3.4233,3.9051,2.9972,3.7502,2026-11-30
+2026-11-30,FL-sebring,"Sebring, FL",aaa_fl,metro,FL,3.3685,3.8067,4.2270,5.4072,3.3669,3.4479,3.9053,3.0441,3.6990,2026-11-30
+2026-11-30,FL-tallahassee,"Tallahassee, FL",aaa_fl,metro,FL,3.2968,3.7645,4.1309,5.2739,3.3056,3.3688,3.8613,2.8616,3.5953,2026-11-30
+2026-11-30,FL-tampa-st-petersburg-clearwater,"Tampa-St. Petersburg-Clearwater, FL",aaa_fl,metro,FL,3.2851,3.7576,4.1031,5.4962,3.2969,3.4674,3.8708,3.0209,3.7665,2026-11-30
+2026-11-30,FL-the-villages,"The Villages, FL",aaa_fl,metro,FL,3.1390,3.5390,3.8868,5.0436,3.1454,3.3201,3.7030,2.9748,3.7413,2026-11-30
+2026-11-30,FL-west-palm-beach-boca-raton,"West Palm Beach-Boca Raton, FL",aaa_fl,metro,FL,3.5512,4.0219,4.3439,5.5808,3.5582,3.6557,4.0831,3.1990,3.7974,2026-11-30
+2026-11-30,GA,Georgia,aaa_states,state,GA,3.0194,3.4831,3.9242,5.1112,,,,,,2026-11-30
+2026-11-30,GA-albany,"Albany, GA",aaa_ga,metro,GA,2.9182,3.4055,3.8150,5.1065,2.9421,2.9719,3.4295,2.7356,3.5556,2026-11-30
+2026-11-30,GA-athens,"Athens, GA",aaa_ga,metro,GA,2.9929,3.3884,3.8375,5.1485,3.0113,3.1872,3.6356,2.8252,3.5841,2026-11-30
+2026-11-30,GA-atlanta,"Atlanta, GA",aaa_ga,metro,GA,3.0420,3.5220,3.9853,5.1774,3.0541,3.2319,3.6318,2.8637,3.6530,2026-11-30
+2026-11-30,GA-augusta-aiken-ga-only,"Augusta-Aiken (GA only), GA",aaa_ga,metro,GA,2.9270,3.3728,3.7940,5.0148,2.9467,3.0017,3.5224,2.7394,3.4938,2026-11-30
+2026-11-30,GA-brunswick,"Brunswick, GA",aaa_ga,metro,GA,2.8506,3.3209,3.6464,4.9340,2.8487,2.9266,3.4574,2.7111,3.5987,2026-11-30
+2026-11-30,GA-catoosa-dade-walker,"Catoosa-Dade-Walker, GA",aaa_ga,metro,GA,2.8633,3.2900,3.6712,5.0045,2.8707,2.9812,3.4583,2.7032,3.4248,2026-11-30
+2026-11-30,GA-columbus-ga-only,"Columbus (GA only), GA",aaa_ga,metro,GA,3.0362,3.5042,3.9546,5.2005,3.0304,3.0754,3.5459,2.7378,3.5886,2026-11-30
+2026-11-30,GA-dalton,"Dalton, GA",aaa_ga,metro,GA,2.9480,3.4083,3.8112,4.9720,2.9653,3.0281,3.5298,2.6858,3.5323,2026-11-30
+2026-11-30,GA-gainesville,"Gainesville, GA",aaa_ga,metro,GA,3.0079,3.4717,3.9706,5.1198,3.0170,3.2226,3.6230,2.8329,3.5815,2026-11-30
+2026-11-30,GA-hinesville-fort-stewart,"Hinesville-Fort Stewart, GA",aaa_ga,metro,GA,2.9305,3.1910,3.6597,5.1003,2.9693,3.0599,3.5827,2.6988,3.6073,2026-11-30
+2026-11-30,GA-macon,"Macon, GA",aaa_ga,metro,GA,3.0811,3.5100,3.9071,5.1697,3.0979,3.2362,3.6477,2.8569,3.6341,2026-11-30
+2026-11-30,GA-rome,"Rome, GA",aaa_ga,metro,GA,2.9755,3.4738,3.9419,5.1306,2.9964,3.1500,3.5429,2.7157,3.4628,2026-11-30
+2026-11-30,GA-savannah,"Savannah, GA",aaa_ga,metro,GA,3.0483,3.5144,3.9477,4.9203,3.0650,3.1839,3.6352,2.8890,3.5978,2026-11-30
+2026-11-30,GA-valdosta,"Valdosta, GA",aaa_ga,metro,GA,3.0246,3.4610,3.8651,4.9359,3.0338,3.1587,3.5735,2.7811,3.4590,2026-11-30
+2026-11-30,GA-warner-robins,"Warner Robins, GA",aaa_ga,metro,GA,2.9058,3.3464,3.7877,4.9748,2.9255,3.0142,3.5232,2.7790,3.5170,2026-11-30
+2026-11-30,HI,Hawaii,aaa_states,state,HI,5.5655,5.8501,6.0913,7.2208,,,,,,2026-11-30
+2026-11-30,HI-hilo,"Hilo, HI",aaa_hi,metro,HI,5.6340,5.9160,6.1915,7.3032,5.6485,5.6445,5.7038,4.6617,5.2010,2026-11-30
+2026-11-30,HI-honolulu,"Honolulu, HI",aaa_hi,metro,HI,5.5245,5.8304,6.0799,7.1034,5.5355,5.5510,5.5970,4.3608,5.1350,2026-11-30
+2026-11-30,HI-kahului,"Kahului, HI",aaa_hi,metro,HI,5.5574,5.7661,6.0372,7.3490,5.5490,5.6203,5.7440,4.4487,5.4190,2026-11-30
+2026-11-30,HI-lihue-kauai,"Lihue (Kauai), HI",aaa_hi,metro,HI,5.7483,6.0690,6.2765,7.4490,5.7546,5.7423,5.8615,4.9661,5.5457,2026-11-30
+2026-11-30,HI-wailuku,"Wailuku, HI",aaa_hi,metro,HI,5.5574,5.7661,6.0372,7.3490,5.5490,5.6203,5.7440,4.4487,5.4190,2026-11-30
+2026-11-30,IA,Iowa,aaa_states,state,IA,3.1854,3.5894,4.0661,5.2229,,,,,,2026-11-30
+2026-11-30,IA-ames,"Ames, IA",aaa_ia,metro,IA,3.0757,3.1790,4.0383,4.7748,3.0887,3.3022,4.1043,2.7978,3.5522,2026-11-30
+2026-11-30,IA-cedar-rapids,"Cedar Rapids, IA",aaa_ia,metro,IA,3.1417,3.7003,4.0951,5.3001,3.1710,3.3605,4.0509,2.6515,3.6867,2026-11-30
+2026-11-30,IA-council-bluffs,"Council Bluffs, IA",aaa_ia,metro,IA,3.4310,3.6282,4.4823,5.5468,3.4550,3.5578,4.1705,2.5521,3.6638,2026-11-30
+2026-11-30,IA-davenport-moline-rock-island-ia-only,"Davenport-Moline-Rock Island (IA only), IA",aaa_ia,metro,IA,3.1781,3.6453,4.1967,5.4881,3.1990,3.3835,4.1081,2.6091,3.7525,2026-11-30
+2026-11-30,IA-des-moines,"Des Moines, IA",aaa_ia,metro,IA,2.9414,3.4113,3.8234,4.8298,2.9700,3.1807,3.9606,2.6738,3.5315,2026-11-30
+2026-11-30,IA-dubuque,"Dubuque, IA",aaa_ia,metro,IA,3.1946,3.3778,4.2483,5.2599,3.2382,3.5272,4.2581,2.8507,3.7298,2026-11-30
+2026-11-30,IA-iowa-city,"Iowa City, IA",aaa_ia,metro,IA,3.2783,3.6210,4.2877,5.3772,3.3473,3.5048,4.0791,2.8078,3.6064,2026-11-30
+2026-11-30,IA-sioux-city-ia-only,"Sioux City (IA only), IA",aaa_ia,metro,IA,2.8607,3.2560,3.7408,5.4524,2.9123,3.0839,4.1068,2.3544,3.4506,2026-11-30
+2026-11-30,IA-waterloo-cedar-falls,"Waterloo-Cedar Falls, IA",aaa_ia,metro,IA,3.0653,3.5990,3.9750,5.3264,3.0957,3.3555,4.0125,2.6624,3.8482,2026-11-30
+2026-11-30,ID,Idaho,aaa_states,state,ID,3.6841,3.9901,4.2443,5.7022,,,,,,2026-11-30
+2026-11-30,ID-boise-city,"Boise City, ID",aaa_id,metro,ID,3.7781,4.0034,4.2546,5.5921,3.7931,3.9681,4.6616,3.2355,3.7283,2026-11-30
+2026-11-30,ID-coeur-d-alene,"Coeur D'Alene, ID",aaa_id,metro,ID,3.2786,3.5021,3.8817,5.6536,3.2863,3.5101,4.2509,3.1029,3.7831,2026-11-30
+2026-11-30,ID-franklin,"Franklin, ID",aaa_id,metro,ID,3.8190,4.0090,4.2590,5.8190,3.8757,3.9073,4.5965,3.0990,3.7990,2026-11-30
+2026-11-30,ID-idaho-falls,"Idaho Falls, ID",aaa_id,metro,ID,3.6087,3.9426,4.1517,5.6918,3.6349,3.8300,4.5234,3.1133,3.6470,2026-11-30
+2026-11-30,ID-lewiston,"Lewiston, ID",aaa_id,metro,ID,3.7149,4.1320,4.3790,5.8248,3.7385,3.9201,4.3347,3.1182,3.8703,2026-11-30
+2026-11-30,ID-pocatello,"Pocatello, ID",aaa_id,metro,ID,3.6306,3.9790,4.3310,5.7990,3.6513,3.8933,4.4964,3.1961,3.6374,2026-11-30
+2026-11-30,ID-twin-falls,"Twin Falls, ID",aaa_id,metro,ID,3.7477,4.1056,4.4161,5.7974,3.7672,3.8893,4.6192,3.2271,3.7971,2026-11-30
+2026-11-30,IL,Illinois,aaa_states,state,IL,3.6694,4.2445,4.8138,5.7387,,,,,,2026-11-30
+2026-11-30,IL-bloomington-normal,"Bloomington-Normal, IL",aaa_il,metro,IL,3.5108,4.0639,4.6349,5.6279,3.5302,3.7376,4.6211,3.0312,3.7575,2026-11-30
+2026-11-30,IL-carbondale-marion,"Carbondale-Marion, IL",aaa_il,metro,IL,3.6533,4.1327,4.6851,5.7785,3.6830,3.9303,4.5967,2.9847,3.8461,2026-11-30
+2026-11-30,IL-champaign-urbana,"Champaign-Urbana, IL",aaa_il,metro,IL,3.6479,4.1996,4.7539,5.4735,3.6701,3.8914,4.6363,2.9969,3.7707,2026-11-30
+2026-11-30,IL-chicago-metro,"Chicago Metro, IL",aaa_il,metro,IL,3.7132,4.3027,4.9106,5.8052,3.7329,3.9280,4.9189,3.3062,3.9602,2026-11-30
+2026-11-30,IL-city-of-chicago,"City of Chicago, IL",aaa_il,metro,IL,4.1750,4.9345,5.5483,6.3779,4.1808,4.3851,5.2053,3.5760,4.1340,2026-11-30
+2026-11-30,IL-danville,"Danville, IL",aaa_il,metro,IL,3.4858,3.8500,4.4982,5.4105,3.5415,3.8461,4.7129,3.0078,3.8109,2026-11-30
+2026-11-30,IL-davenport-moline-rock-island-il-only,"Davenport-Moline-Rock Island (IL only), IL",aaa_il,metro,IL,3.9727,4.4353,4.9447,5.8729,3.9663,4.1018,4.6534,3.1546,3.8433,2026-11-30
+2026-11-30,IL-decatur,"Decatur, IL",aaa_il,metro,IL,3.3633,3.9935,4.5881,5.7067,3.3673,3.5507,4.6964,2.7744,3.6653,2026-11-30
+2026-11-30,IL-east-saint-louis,"East Saint Louis, IL",aaa_il,metro,IL,3.6509,4.1391,4.5455,5.8458,3.6635,3.8045,4.4474,3.0574,3.8061,2026-11-30
+2026-11-30,IL-elgin,"Elgin, IL",aaa_il,metro,IL,3.5500,4.1495,4.6939,5.8335,3.5657,3.7722,4.8050,3.1554,3.9254,2026-11-30
+2026-11-30,IL-kankakee-bradley,"Kankakee-Bradley, IL",aaa_il,metro,IL,3.3851,3.9597,4.4746,5.6631,3.4284,3.6717,4.7561,3.0559,3.8920,2026-11-30
+2026-11-30,IL-lake-county,"Lake County, IL",aaa_il,metro,IL,3.5698,4.2584,4.8190,5.8220,3.5838,3.8243,4.8197,3.1567,3.8518,2026-11-30
+2026-11-30,IL-peoria-pekin,"Peoria-Pekin, IL",aaa_il,metro,IL,3.9134,4.5979,5.1796,5.9196,3.9159,4.0971,4.7362,3.1092,3.8723,2026-11-30
+2026-11-30,IL-quincy,"Quincy, IL",aaa_il,metro,IL,3.7760,0.0000,5.4990,5.5990,3.7915,3.9080,4.6298,3.1226,3.8919,2026-11-30
+2026-11-30,IL-rockford,"Rockford, IL",aaa_il,metro,IL,3.6448,4.2223,4.7875,5.6869,3.6524,3.8517,4.7824,3.0195,3.8468,2026-11-30
+2026-11-30,IL-springfield,"Springfield, IL",aaa_il,metro,IL,3.6158,4.2798,4.7725,5.3462,3.6194,3.8011,4.6473,3.0660,3.7182,2026-11-30
+2026-11-30,IN,Indiana,aaa_states,state,IN,2.7956,3.4083,3.9210,5.8833,,,,,,2026-11-30
+2026-11-30,IN-bloomington,"Bloomington, IN",aaa_in,metro,IN,2.9035,3.5308,4.1016,5.9718,2.9448,3.1323,3.9301,2.9232,4.0738,2026-11-30
+2026-11-30,IN-clarksville,"Clarksville, IN",aaa_in,metro,IN,2.8728,3.3543,3.8809,5.8517,2.8792,3.1125,3.8573,2.7471,3.8186,2026-11-30
+2026-11-30,IN-columbus,"Columbus, IN",aaa_in,metro,IN,2.9193,3.5127,4.0490,5.8410,2.9467,3.1728,3.8968,2.8364,3.8733,2026-11-30
+2026-11-30,IN-dearborn-franklin-ohio-union,"Dearborn-Franklin-Ohio-Union, IN",aaa_in,metro,IN,2.8119,3.3123,3.8290,5.7554,2.8310,3.1042,4.0293,2.9254,3.7896,2026-11-30
+2026-11-30,IN-elkhart,"Elkhart, IN",aaa_in,metro,IN,2.8111,3.3765,3.9268,5.8277,2.8231,2.9903,3.8903,2.8467,3.9263,2026-11-30
+2026-11-30,IN-evansville,"Evansville, IN",aaa_in,metro,IN,2.8694,3.4150,3.8531,6.0319,2.8753,3.0019,3.5898,2.6723,3.7208,2026-11-30
+2026-11-30,IN-fort-wayne,"Fort Wayne, IN",aaa_in,metro,IN,2.7089,3.2460,3.8240,5.8883,2.7312,2.9407,3.8783,2.7287,3.9993,2026-11-30
+2026-11-30,IN-gary,"Gary, IN",aaa_in,metro,IN,2.7598,3.3201,3.8151,5.8037,2.7765,2.9315,3.8732,2.8280,3.9228,2026-11-30
+2026-11-30,IN-indianapolis,"Indianapolis, IN",aaa_in,metro,IN,2.7339,3.4639,3.9644,6.0299,2.7446,2.9670,3.8841,2.7329,3.9220,2026-11-30
+2026-11-30,IN-kokomo,"Kokomo, IN",aaa_in,metro,IN,2.6321,3.2690,3.7859,5.9693,2.6661,2.9508,3.8709,2.7369,3.8918,2026-11-30
+2026-11-30,IN-lafayette,"Lafayette, IN",aaa_in,metro,IN,2.6217,3.1501,3.6209,5.8514,2.6312,2.8250,3.8158,2.9478,3.9707,2026-11-30
+2026-11-30,IN-michigan-city-la-porte,"Michigan City-La Porte, IN",aaa_in,metro,IN,2.7753,3.3271,3.8902,5.6560,2.8001,3.0015,3.8692,2.8916,3.9252,2026-11-30
+2026-11-30,IN-muncie,"Muncie, IN",aaa_in,metro,IN,2.7170,3.2300,3.7668,5.6679,2.7485,2.9482,3.8140,2.7425,3.8717,2026-11-30
+2026-11-30,IN-south-bend,"South Bend, IN",aaa_in,metro,IN,2.8239,3.4115,3.9645,5.9887,2.8436,3.0214,3.9072,2.8574,3.9297,2026-11-30
+2026-11-30,IN-terre-haute,"Terre Haute, IN",aaa_in,metro,IN,2.7628,3.2771,3.7943,5.5095,2.7962,3.0304,3.8931,2.7412,3.9024,2026-11-30
+2026-11-30,KS,Kansas,aaa_states,state,KS,3.2550,3.6170,3.9981,5.1795,,,,,,2026-11-30
+2026-11-30,KS-kansas-city-ks-only,"Kansas City (KS only), KS",aaa_ks,metro,KS,3.3575,3.7691,4.1745,5.2815,3.3694,3.4970,3.8828,2.7378,3.5936,2026-11-30
+2026-11-30,KS-lawrence,"Lawrence, KS",aaa_ks,metro,KS,3.3193,3.7110,4.1797,5.1605,3.3184,3.3899,3.8669,2.7164,3.6090,2026-11-30
+2026-11-30,KS-manhattan,"Manhattan, KS",aaa_ks,metro,KS,3.2060,3.6190,4.1223,4.9698,3.2186,3.2176,3.9817,2.6209,3.4563,2026-11-30
+2026-11-30,KS-topeka,"Topeka, KS",aaa_ks,metro,KS,3.2047,3.5823,3.9724,4.9103,3.2092,3.2881,3.8912,2.5807,3.5437,2026-11-30
+2026-11-30,KS-wichita,"Wichita, KS",aaa_ks,metro,KS,3.1446,3.4352,3.7091,5.3121,3.1571,3.3609,3.9387,2.7063,3.5631,2026-11-30
+2026-11-30,KY,Kentucky,aaa_states,state,KY,3.1507,3.6790,4.1225,5.4463,,,,,,2026-11-30
+2026-11-30,KY-bowling-green,"Bowling Green, KY",aaa_ky,metro,KY,2.8935,3.3853,3.8038,4.9813,2.9039,3.0454,3.7098,2.4558,3.3976,2026-11-30
+2026-11-30,KY-covington,"Covington, KY",aaa_ky,metro,KY,3.0779,3.6675,4.1739,5.5751,3.0899,3.3537,4.2654,2.8200,3.5273,2026-11-30
+2026-11-30,KY-elizabethtown-fort-knox,"Elizabethtown-Fort Knox, KY",aaa_ky,metro,KY,2.9720,3.5424,4.0087,5.0543,2.9798,3.2246,3.8805,2.4619,3.4295,2026-11-30
+2026-11-30,KY-henderson,"Henderson, KY",aaa_ky,metro,KY,2.7144,3.2690,3.5046,5.3032,2.7258,2.7365,3.5494,2.2530,3.1611,2026-11-30
+2026-11-30,KY-hopkinsville,"Hopkinsville, KY",aaa_ky,metro,KY,2.9841,3.4680,3.8676,5.2260,2.9922,3.1034,3.6652,2.5392,3.5834,2026-11-30
+2026-11-30,KY-huntington-ashland-ky-only,"Huntington-Ashland (KY only), KY",aaa_ky,metro,KY,3.4890,4.0882,4.5001,5.7313,3.4934,3.7605,4.0540,2.8376,3.6646,2026-11-30
+2026-11-30,KY-lexington,"Lexington, KY",aaa_ky,metro,KY,3.2389,3.8509,4.2449,5.6817,3.2470,3.4404,3.9726,2.6168,3.5047,2026-11-30
+2026-11-30,KY-louisville-ky-only,"Louisville (KY only), KY",aaa_ky,metro,KY,2.9311,3.5194,3.9517,5.2778,2.9501,3.1995,3.9521,2.5797,3.5332,2026-11-30
+2026-11-30,KY-owensboro,"Owensboro, KY",aaa_ky,metro,KY,2.9272,3.5565,4.2795,5.5652,2.9300,2.9867,3.6986,2.4975,3.4515,2026-11-30
+2026-11-30,LA,Louisiana,aaa_states,state,LA,3.1399,3.5996,4.0186,5.1613,,,,,,2026-11-30
+2026-11-30,LA-alexandria,"Alexandria, LA",aaa_la,metro,LA,3.3054,3.7976,4.2629,5.3979,3.3046,3.4250,3.7449,2.5702,3.4106,2026-11-30
+2026-11-30,LA-baton-rouge,"Baton Rouge, LA",aaa_la,metro,LA,3.0654,3.5422,3.9702,5.1164,3.0703,3.1652,3.6655,2.5990,3.3644,2026-11-30
+2026-11-30,LA-hammond,"Hammond, LA",aaa_la,metro,LA,3.0022,3.4183,3.8571,5.0460,3.0066,3.1258,3.6999,2.6329,3.3863,2026-11-30
+2026-11-30,LA-houma-thibodaux,"Houma-Thibodaux, LA",aaa_la,metro,LA,3.3138,3.7245,4.1643,5.2022,3.2939,3.4038,3.8367,2.6344,3.2481,2026-11-30
+2026-11-30,LA-lafayette,"Lafayette, LA",aaa_la,metro,LA,3.1402,3.5819,4.0030,5.1915,3.1382,3.2622,3.7275,2.5731,3.3256,2026-11-30
+2026-11-30,LA-lake-charles,"Lake Charles, LA",aaa_la,metro,LA,3.2307,3.7476,4.2084,5.1987,3.2464,3.3850,3.8633,2.6788,3.2968,2026-11-30
+2026-11-30,LA-monroe,"Monroe, LA",aaa_la,metro,LA,2.9575,3.3793,3.7654,4.9579,2.9611,3.0400,3.6473,2.4502,3.3174,2026-11-30
+2026-11-30,LA-new-orleans,"New Orleans, LA",aaa_la,metro,LA,3.0921,3.6882,4.0579,5.1984,3.0939,3.1776,3.6878,2.5972,3.3449,2026-11-30
+2026-11-30,LA-shreveport-bossier-city,"Shreveport-Bossier City, LA",aaa_la,metro,LA,3.0681,3.4906,3.8879,5.0058,3.0775,3.1834,3.7163,2.5163,3.3006,2026-11-30
+2026-11-30,MA,Massachusetts,aaa_states,state,MA,3.6932,4.3641,4.7904,5.8751,,,,,,2026-11-30
+2026-11-30,MA-barnstable-yarmouth,"Barnstable-Yarmouth, MA",aaa_ma,metro,MA,3.7852,4.3814,4.7956,5.8758,3.7966,3.8830,4.2480,3.0916,3.8438,2026-11-30
+2026-11-30,MA-boston-ma-only,"Boston (MA only), MA",aaa_ma,metro,MA,3.6701,4.3235,4.7475,5.8237,3.6728,3.7865,4.1889,3.0242,3.8549,2026-11-30
+2026-11-30,MA-cambridge-newton-framingham,"Cambridge-Newton-Framingham, MA",aaa_ma,metro,MA,3.7192,4.4118,4.8624,5.9762,3.7264,3.8214,4.2270,3.0698,3.9207,2026-11-30
+2026-11-30,MA-pittsfield,"Pittsfield, MA",aaa_ma,metro,MA,3.9980,4.6790,5.0345,6.0580,3.9970,4.0751,4.3525,3.0998,3.9549,2026-11-30
+2026-11-30,MA-seekonk,"Seekonk, MA",aaa_ma,metro,MA,3.4931,4.1686,4.5624,5.5913,3.5066,3.6340,4.0295,2.9192,3.7458,2026-11-30
+2026-11-30,MA-springfield,"Springfield, MA",aaa_ma,metro,MA,3.6366,4.2949,4.6511,5.9040,3.6335,3.7529,4.0517,2.9576,3.7967,2026-11-30
+2026-11-30,MA-worcester,"Worcester, MA",aaa_ma,metro,MA,3.7165,4.4734,4.9066,5.9213,3.7176,3.8575,4.2207,3.0365,3.8597,2026-11-30
+2026-11-30,MD,Maryland,aaa_states,state,MD,3.5377,4.1548,4.4616,5.7883,,,,,,2026-11-30
+2026-11-30,MD-annapolis,"Annapolis, MD",aaa_md,metro,MD,3.5149,4.1708,4.4456,5.7865,3.5125,3.6211,3.9644,2.9995,3.8228,2026-11-30
+2026-11-30,MD-baltimore,"Baltimore, MD",aaa_md,metro,MD,3.5093,4.0699,4.3728,5.7753,3.5114,3.6167,3.9637,2.9924,3.7853,2026-11-30
+2026-11-30,MD-bowie-st-charles,"Bowie-St. Charles, MD",aaa_md,metro,MD,3.5784,4.3613,4.6307,5.8443,3.5856,3.7061,4.0113,2.9866,3.8473,2026-11-30
+2026-11-30,MD-cumberland-md-only,"Cumberland (MD Only), MD",aaa_md,metro,MD,3.9347,4.4590,4.8652,5.4199,3.9409,4.0282,4.3397,3.0228,3.8790,2026-11-30
+2026-11-30,MD-frederick,"Frederick, MD",aaa_md,metro,MD,3.5194,3.9815,4.3230,5.8047,3.5349,3.6679,4.0009,2.9015,3.8111,2026-11-30
+2026-11-30,MD-hagerstown,"Hagerstown, MD",aaa_md,metro,MD,3.3302,3.7893,4.1771,5.5040,3.3436,3.4712,4.0134,2.9560,3.7987,2026-11-30
+2026-11-30,MD-salisbury,"Salisbury, MD",aaa_md,metro,MD,3.4868,4.0052,4.2410,5.7847,3.4893,3.6202,3.9447,3.0034,3.7923,2026-11-30
+2026-11-30,MD-washington-md-only,"Washington (MD only), MD",aaa_md,metro,MD,3.5896,4.2499,4.5819,5.8866,3.6101,3.7396,4.0952,3.0000,3.8372,2026-11-30
+2026-11-30,ME,Maine,aaa_states,state,ME,3.7418,4.3091,4.7980,5.8901,,,,,,2026-11-30
+2026-11-30,ME-bangor,"Bangor, ME",aaa_me,metro,ME,3.7659,4.4154,4.8426,5.7973,3.7777,3.8828,4.2738,2.9851,3.9720,2026-11-30
+2026-11-30,ME-lewiston-auburn,"Lewiston-Auburn, ME",aaa_me,metro,ME,3.6488,4.3031,4.8022,6.0003,3.6550,3.7892,4.2484,3.0396,4.0845,2026-11-30
+2026-11-30,ME-portland,"Portland, ME",aaa_me,metro,ME,3.7414,4.2656,4.7294,5.9882,3.7453,3.8805,4.2454,3.0349,4.0353,2026-11-30
+2026-11-30,MI,Michigan,aaa_states,state,MI,3.5870,4.2490,4.8532,5.8020,,,,,,2026-11-30
+2026-11-30,MI-ann-arbor,"Ann Arbor, MI",aaa_mi,metro,MI,3.6126,4.3023,4.9019,5.9256,3.6342,3.6924,4.6414,3.0579,3.8407,2026-11-30
+2026-11-30,MI-benton-harbor,"Benton Harbor, MI",aaa_mi,metro,MI,3.4032,4.0453,4.5968,5.8151,3.4211,3.5417,4.6012,2.8802,3.9217,2026-11-30
+2026-11-30,MI-flint,"Flint, MI",aaa_mi,metro,MI,3.6083,4.2474,4.8491,5.7077,3.6191,3.4747,4.5208,2.8726,3.8636,2026-11-30
+2026-11-30,MI-grand-rapids-muskegon-holland,"Grand Rapids-Muskegon-Holland, MI",aaa_mi,metro,MI,3.5741,4.2001,4.7863,5.6715,3.5884,3.4663,4.5575,2.9458,3.8165,2026-11-30
+2026-11-30,MI-jackson,"Jackson, MI",aaa_mi,metro,MI,3.5403,4.1990,4.7327,5.9251,3.5582,3.4890,4.6228,3.0174,3.8199,2026-11-30
+2026-11-30,MI-lansing-east-lansing,"Lansing-East Lansing, MI",aaa_mi,metro,MI,3.6779,4.3220,4.9138,5.8025,3.6890,3.4631,4.5311,2.9724,3.9202,2026-11-30
+2026-11-30,MI-marquette,"Marquette, MI",aaa_mi,metro,MI,3.4951,4.2490,4.7020,5.7367,3.5003,3.5994,4.5036,2.7716,3.6202,2026-11-30
+2026-11-30,MI-metro-detroit,"Metro Detroit, MI",aaa_mi,metro,MI,3.5664,4.2839,4.9213,5.8943,3.5748,3.6019,4.6674,2.9612,3.8041,2026-11-30
+2026-11-30,MI-saginaw-bay-city-midland,"Saginaw-Bay City-Midland, MI",aaa_mi,metro,MI,3.6837,4.3276,4.9431,5.8918,3.6967,3.4026,4.5768,2.9303,3.8816,2026-11-30
+2026-11-30,MI-traverse-city,"Traverse City, MI",aaa_mi,metro,MI,3.4911,4.0830,4.7440,5.9040,3.5019,3.5819,4.5790,2.6315,3.7490,2026-11-30
+2026-11-30,MN,Minnesota,aaa_states,state,MN,3.2719,3.7653,4.2711,5.3817,,,,,,2026-11-30
+2026-11-30,MN-duluth-superior-mn-only,"Duluth-Superior (MN only), MN",aaa_mn,metro,MN,3.3396,3.7790,4.2004,5.6607,3.3754,3.4937,4.2540,2.6665,3.7944,2026-11-30
+2026-11-30,MN-houston-county,"Houston County, MN",aaa_mn,metro,MN,3.1776,0.0000,4.3690,5.3390,3.1934,3.3476,4.2232,2.6323,3.8740,2026-11-30
+2026-11-30,MN-mankato,"Mankato, MN",aaa_mn,metro,MN,3.2730,3.7220,4.2632,5.0062,3.2930,3.3858,4.1118,2.6797,3.7852,2026-11-30
+2026-11-30,MN-minneapolis-st-paul-mn-only,"Minneapolis-St. Paul (MN only), MN",aaa_mn,metro,MN,3.2834,3.8030,4.2903,5.4404,3.3024,3.4861,4.1373,3.0113,3.8395,2026-11-30
+2026-11-30,MN-moorhead,"Moorhead, MN",aaa_mn,metro,MN,3.0926,3.4833,4.0540,4.9965,3.0942,3.2360,3.9151,2.5356,3.4669,2026-11-30
+2026-11-30,MN-polk-county,"Polk County, MN",aaa_mn,metro,MN,3.3120,3.9990,4.5770,5.5899,3.3235,3.5190,4.1579,2.7549,3.6500,2026-11-30
+2026-11-30,MN-rochester,"Rochester, MN",aaa_mn,metro,MN,3.2960,3.6990,4.3747,5.4244,3.3181,3.5360,4.1940,2.9637,3.8681,2026-11-30
+2026-11-30,MN-st-cloud,"St. Cloud, MN",aaa_mn,metro,MN,3.0104,3.4668,4.0496,4.9483,3.0316,3.2231,4.0173,2.7423,3.6449,2026-11-30
+2026-11-30,MO,Missouri,aaa_states,state,MO,3.1513,3.5615,3.9037,5.2864,,,,,,2026-11-30
+2026-11-30,MO-cape-girardeau,"Cape Girardeau, MO",aaa_mo,metro,MO,3.4415,3.9020,4.1790,5.6061,3.4587,3.6563,3.9776,2.7030,3.4811,2026-11-30
+2026-11-30,MO-columbia,"Columbia, MO",aaa_mo,metro,MO,3.2513,3.6501,4.0367,5.4000,3.2717,3.4811,3.9133,2.7439,3.4490,2026-11-30
+2026-11-30,MO-jefferson-city,"Jefferson City, MO",aaa_mo,metro,MO,3.4054,3.8024,4.1465,5.4892,3.4222,3.5543,4.0041,2.7489,3.4161,2026-11-30
+2026-11-30,MO-joplin,"Joplin, MO",aaa_mo,metro,MO,2.7157,3.0569,3.3969,5.0663,2.7472,2.8914,3.8474,2.3488,3.3836,2026-11-30
+2026-11-30,MO-kansas-city-mo-only,"Kansas City (MO only), MO",aaa_mo,metro,MO,3.3472,3.7300,4.0887,5.3036,3.3710,3.4997,3.8947,2.7332,3.5587,2026-11-30
+2026-11-30,MO-springfield,"Springfield, MO",aaa_mo,metro,MO,2.7335,3.0778,3.4468,5.0719,2.7529,2.9089,3.8391,2.4734,3.4611,2026-11-30
+2026-11-30,MO-st-joseph,"St. Joseph, MO",aaa_mo,metro,MO,3.2392,3.6880,3.9423,5.1546,3.2392,3.3788,3.9064,2.7488,3.5047,2026-11-30
+2026-11-30,MO-st-louis-mo-only,"St. Louis (MO only), MO",aaa_mo,metro,MO,3.1298,3.5601,3.9056,5.2996,3.1446,3.3118,3.7530,2.7767,3.4709,2026-11-30
+2026-11-30,MS,Mississippi,aaa_states,state,MS,3.2624,3.7191,4.1258,5.2355,,,,,,2026-11-30
+2026-11-30,MS-biloxi-gulfport-pascagoula,"Biloxi-Gulfport-Pascagoula, MS",aaa_ms,metro,MS,3.0193,3.4615,3.8797,5.0725,3.0203,3.1154,3.6500,2.4762,3.2676,2026-11-30
+2026-11-30,MS-hattiesburg,"Hattiesburg, MS",aaa_ms,metro,MS,3.0867,3.5367,3.8922,5.1221,3.0898,3.1517,3.6465,2.5738,3.2661,2026-11-30
+2026-11-30,MS-jackson,"Jackson, MS",aaa_ms,metro,MS,3.2737,3.7199,4.1512,5.2016,3.2813,3.3956,3.8082,2.5930,3.2744,2026-11-30
+2026-11-30,MS-south-haven-olive-branch,"South Haven - Olive Branch, MS",aaa_ms,metro,MS,3.2573,3.8701,4.3110,5.3677,3.2685,3.3520,3.8220,2.5254,3.3756,2026-11-30
+2026-11-30,MT,Montana,aaa_states,state,MT,3.3672,3.6576,4.0249,5.5162,,,,,,2026-11-30
+2026-11-30,MT-billings,"Billings, MT",aaa_mt,metro,MT,3.3610,3.6867,4.0906,5.5333,3.3629,3.4384,4.2893,2.9717,3.4728,2026-11-30
+2026-11-30,MT-great-falls,"Great Falls, MT",aaa_mt,metro,MT,3.3032,3.6309,3.9181,5.4311,3.3107,3.4070,4.3841,2.9637,3.4870,2026-11-30
+2026-11-30,MT-missoula,"Missoula, MT",aaa_mt,metro,MT,3.3405,3.6323,3.9279,5.5583,3.3348,3.4699,4.4094,2.9988,3.5363,2026-11-30
+2026-11-30,NC,North Carolina,aaa_states,state,NC,2.8882,3.3357,3.7570,5.0545,,,,,,2026-11-30
+2026-11-30,NC-asheville,"Asheville, NC",aaa_nc,metro,NC,3.1605,3.6969,4.0700,5.2612,3.1623,3.2580,3.5554,2.8085,3.5266,2026-11-30
+2026-11-30,NC-burlington,"Burlington, NC",aaa_nc,metro,NC,2.9480,3.4088,3.8682,5.0540,2.9547,3.0488,3.4043,2.7975,3.6105,2026-11-30
+2026-11-30,NC-charlotte-gastonia-rock-hill-nc-only,"Charlotte-Gastonia-Rock Hill (NC only), NC",aaa_nc,metro,NC,2.8459,3.3150,3.7274,4.9729,2.8559,2.9519,3.4277,2.7543,3.5188,2026-11-30
+2026-11-30,NC-durham-chapel-hill,"Durham-Chapel Hill, NC",aaa_nc,metro,NC,3.0411,3.4508,3.8850,5.2456,3.0399,3.1366,3.5063,2.8681,3.6012,2026-11-30
+2026-11-30,NC-fayetteville,"Fayetteville, NC",aaa_nc,metro,NC,2.7112,3.1151,3.5684,4.8702,2.7216,2.7952,3.2559,2.6173,3.4903,2026-11-30
+2026-11-30,NC-goldsboro,"Goldsboro, NC",aaa_nc,metro,NC,2.6798,3.1729,3.5908,4.7687,2.6726,2.8231,3.2163,2.6259,3.5538,2026-11-30
+2026-11-30,NC-greensboro,"Greensboro, NC",aaa_nc,metro,NC,2.9324,3.3744,3.7868,5.1314,2.9465,3.0405,3.4558,2.7401,3.5425,2026-11-30
+2026-11-30,NC-hickory-lenoir-morganton,"Hickory-Lenoir-Morganton, NC",aaa_nc,metro,NC,2.7621,3.1833,3.5890,4.8792,2.7760,2.8718,3.3262,2.6926,3.4203,2026-11-30
+2026-11-30,NC-jacksonville,"Jacksonville, NC",aaa_nc,metro,NC,2.7825,3.2458,3.6664,5.0595,2.7844,2.9280,3.3397,2.6723,3.4780,2026-11-30
+2026-11-30,NC-new-bern,"New Bern, NC",aaa_nc,metro,NC,2.7946,3.2785,3.7108,4.9618,2.8006,2.8903,3.3434,2.6850,3.5309,2026-11-30
+2026-11-30,NC-norfolk-virginia-beach-newport-news,"Norfolk-Virginia Beach-Newport News, NC",aaa_nc,metro,NC,3.1621,3.5457,3.9699,5.2147,3.1621,3.2010,3.5758,2.7857,3.4290,2026-11-30
+2026-11-30,NC-raleigh,"Raleigh, NC",aaa_nc,metro,NC,2.9360,3.3873,3.7921,5.1600,2.9458,3.0382,3.4431,2.7687,3.5838,2026-11-30
+2026-11-30,NC-rocky-mount,"Rocky Mount, NC",aaa_nc,metro,NC,2.7990,3.2358,3.6316,5.0079,2.8076,2.9166,3.2930,2.7066,3.5790,2026-11-30
+2026-11-30,NC-wilmington,"Wilmington, NC",aaa_nc,metro,NC,2.7180,3.2710,3.6786,5.0079,2.7289,2.8224,3.2670,2.7346,3.5014,2026-11-30
+2026-11-30,NC-winston-salem,"Winston-Salem, NC",aaa_nc,metro,NC,2.8622,3.3436,3.7820,5.1155,2.8700,2.9741,3.3690,2.7416,3.5673,2026-11-30
+2026-11-30,ND,North Dakota,aaa_states,state,ND,3.2968,3.6748,4.0889,5.3716,,,,,,2026-11-30
+2026-11-30,ND-bismarck,"Bismarck, ND",aaa_nd,metro,ND,3.4021,3.6496,4.1930,5.4014,3.4005,3.5500,4.1237,2.8194,3.7990,2026-11-30
+2026-11-30,ND-fargo-moorhead-nd-only,"Fargo-Moorhead (ND only), ND",aaa_nd,metro,ND,2.8477,3.2555,3.6586,4.9346,2.8920,3.0976,3.8028,2.5318,3.6378,2026-11-30
+2026-11-30,ND-grand-forks-nd-only,"Grand Forks (ND only), ND",aaa_nd,metro,ND,3.3059,3.7190,4.0378,5.4040,3.3499,3.5408,4.0199,2.7137,3.6221,2026-11-30
+2026-11-30,ND-minot,"Minot, ND",aaa_nd,metro,ND,3.4498,3.7796,4.1785,5.4580,3.4518,3.6143,4.1665,2.7990,3.6884,2026-11-30
+2026-11-30,NE,Nebraska,aaa_states,state,NE,3.3902,3.6695,4.1512,5.2452,,,,,,2026-11-30
+2026-11-30,NE-columbus,"Columbus, NE",aaa_ne,metro,NE,2.7330,3.2790,3.5523,5.3990,2.8790,3.1890,4.1278,2.4490,3.3115,2026-11-30
+2026-11-30,NE-grand-island,"Grand Island, NE",aaa_ne,metro,NE,3.6100,3.7253,4.4067,5.2136,3.6504,3.6636,4.3304,2.7411,3.4083,2026-11-30
+2026-11-30,NE-kearney,"Kearney, NE",aaa_ne,metro,NE,3.5865,4.2178,4.5428,5.4867,3.6276,3.6599,4.3234,2.8209,3.3157,2026-11-30
+2026-11-30,NE-lincoln,"Lincoln, NE",aaa_ne,metro,NE,3.6891,3.9821,4.5812,5.4760,3.7123,3.7368,4.3271,2.7736,3.5128,2026-11-30
+2026-11-30,NE-norfolk,"Norfolk, NE",aaa_ne,metro,NE,3.4961,3.9140,4.4790,5.4828,3.4437,3.4853,4.2684,2.7590,3.4430,2026-11-30
+2026-11-30,NE-north-platte,"North Platte, NE",aaa_ne,metro,NE,3.8895,3.9515,4.5901,5.2230,3.7946,3.8347,4.3406,2.8990,3.4803,2026-11-30
+2026-11-30,NE-omaha-ne-only,"Omaha (NE only), NE",aaa_ne,metro,NE,2.9843,3.3308,3.8784,4.9289,3.0064,3.2207,4.0252,2.5509,3.5460,2026-11-30
+2026-11-30,NH,New Hampshire,aaa_states,state,NH,3.7168,4.3373,4.7979,5.8496,,,,,,2026-11-30
+2026-11-30,NH-manchester,"Manchester, NH",aaa_nh,metro,NH,3.7050,4.3503,4.8177,5.8309,3.7093,3.8280,4.1630,2.9571,3.8732,2026-11-30
+2026-11-30,NH-portsmouth-rochester-nh-only,"Portsmouth-Rochester (NH only), NH",aaa_nh,metro,NH,3.6916,4.2805,4.7140,5.8477,3.6973,3.8283,4.1560,2.9042,3.8122,2026-11-30
+2026-11-30,NJ,New Jersey,aaa_states,state,NJ,3.7134,4.3452,4.6480,5.8064,,,,,,2026-11-30
+2026-11-30,NJ-atlantic-city,"Atlantic City, NJ",aaa_nj,metro,NJ,3.7523,4.3866,4.6075,5.8988,3.7536,3.8322,4.1121,3.0128,3.7968,2026-11-30
+2026-11-30,NJ-bergen-passaic,"Bergen-Passaic, NJ",aaa_nj,metro,NJ,3.7174,4.3663,4.7302,5.8051,3.7171,3.8035,4.1325,3.0017,3.7677,2026-11-30
+2026-11-30,NJ-cape-may,"Cape May, NJ",aaa_nj,metro,NJ,4.0842,4.5723,4.8157,6.0190,4.0842,4.1272,4.3529,3.1765,3.8623,2026-11-30
+2026-11-30,NJ-middlesex-somerset-hunterdon,"Middlesex-Somerset-Hunterdon, NJ",aaa_nj,metro,NJ,3.6918,4.3140,4.6231,5.7649,3.7009,3.7916,4.1444,3.0206,3.8056,2026-11-30
+2026-11-30,NJ-monmouth-ocean,"Monmouth-Ocean, NJ",aaa_nj,metro,NJ,3.7112,4.3642,4.6244,5.8016,3.7244,3.8132,4.1598,3.0753,3.8320,2026-11-30
+2026-11-30,NJ-newark,"Newark, NJ",aaa_nj,metro,NJ,3.7645,4.4316,4.7517,5.8621,3.7679,3.8664,4.1938,3.0634,3.8080,2026-11-30
+2026-11-30,NJ-parsippany-troy-hills,"Parsippany-Troy Hills, NJ",aaa_nj,metro,NJ,3.6748,4.3190,4.6428,5.8150,3.6790,3.7689,4.1243,3.0107,3.7594,2026-11-30
+2026-11-30,NJ-philadelphia-nj-only,"Philadelphia (NJ Only), NJ",aaa_nj,metro,NJ,3.6888,4.2877,4.5409,5.7841,3.6984,3.7942,4.0836,2.9799,3.7720,2026-11-30
+2026-11-30,NJ-trenton,"Trenton, NJ",aaa_nj,metro,NJ,3.6991,4.2879,4.6131,5.7764,3.7238,3.7934,4.1134,3.0191,3.8064,2026-11-30
+2026-11-30,NJ-vineland,"Vineland, NJ",aaa_nj,metro,NJ,3.8472,4.3814,4.5655,5.9718,3.8498,3.9396,4.1529,2.9811,3.8007,2026-11-30
+2026-11-30,NJ-warren-county,"Warren County, NJ",aaa_nj,metro,NJ,3.5986,4.2052,4.4819,5.7170,3.5974,3.7106,4.0604,2.9874,3.7741,2026-11-30
+2026-11-30,NM,New Mexico,aaa_states,state,NM,3.3021,3.7403,4.0630,5.3246,,,,,,2026-11-30
+2026-11-30,NM-albuquerque,"Albuquerque, NM",aaa_nm,metro,NM,3.0929,3.5703,3.8872,5.1568,3.1046,3.3322,4.1162,2.6471,3.4789,2026-11-30
+2026-11-30,NM-farmington,"Farmington, NM",aaa_nm,metro,NM,3.7070,4.1024,4.4085,5.3984,3.7124,3.9023,4.5507,2.9274,3.7299,2026-11-30
+2026-11-30,NM-las-cruces,"Las Cruces, NM",aaa_nm,metro,NM,3.3966,3.9706,4.2694,5.2339,3.4133,3.6501,4.1896,2.7582,3.4964,2026-11-30
+2026-11-30,NM-santa-fe,"Santa Fe, NM",aaa_nm,metro,NM,3.1816,3.6781,3.9907,5.2878,3.1893,3.3674,4.1175,2.6223,3.6209,2026-11-30
+2026-11-30,NV,Nevada,aaa_states,state,NV,4.5975,4.8631,5.1898,6.3644,,,,,,2026-11-30
+2026-11-30,NV-las-vegas-nv-only,"Las Vegas (NV only), NV",aaa_nv,metro,NV,4.6864,5.0138,5.3430,6.4955,4.6786,4.7923,5.3194,3.7915,3.9102,2026-11-30
+2026-11-30,NV-reno,"Reno, NV",aaa_nv,metro,NV,4.6871,4.8494,5.0771,6.3725,4.7034,4.8726,5.3762,3.8237,4.1022,2026-11-30
+2026-11-30,NY,New York,aaa_states,state,NY,3.9079,4.4817,4.8740,6.1166,,,,,,2026-11-30
+2026-11-30,NY-albany-schenectady-troy,"Albany-Schenectady-Troy, NY",aaa_ny,metro,NY,3.8363,4.4626,4.9004,5.9226,3.8428,3.9528,4.3131,3.1380,3.8031,2026-11-30
+2026-11-30,NY-batavia,"Batavia, NY",aaa_ny,metro,NY,4.0653,4.5782,4.9945,6.1690,4.0967,4.1625,4.3369,3.1299,3.9809,2026-11-30
+2026-11-30,NY-binghamton,"Binghamton, NY",aaa_ny,metro,NY,3.9572,4.4653,4.8699,6.0821,3.9644,4.0288,4.3831,3.1346,3.9594,2026-11-30
+2026-11-30,NY-buffalo-niagara-falls,"Buffalo-Niagara Falls, NY",aaa_ny,metro,NY,4.0336,4.5717,4.9372,6.1063,4.0458,4.1450,4.3457,3.1664,3.8945,2026-11-30
+2026-11-30,NY-dutchess-putnam-county,"Dutchess-Putnam County, NY",aaa_ny,metro,NY,3.9497,4.6731,5.0307,6.0835,3.9589,4.0236,4.4070,3.1494,3.8101,2026-11-30
+2026-11-30,NY-elmira,"Elmira, NY",aaa_ny,metro,NY,3.7495,4.2612,4.6652,5.8417,3.7501,3.8555,4.1736,3.0033,3.6803,2026-11-30
+2026-11-30,NY-glens-falls,"Glens Falls, NY",aaa_ny,metro,NY,3.8821,4.4053,4.9061,5.9490,3.8893,3.9932,4.3729,3.2181,3.8716,2026-11-30
+2026-11-30,NY-ithaca,"Ithaca, NY",aaa_ny,metro,NY,4.0790,4.6310,5.0610,6.1772,4.0886,4.1682,4.3890,3.2220,3.9157,2026-11-30
+2026-11-30,NY-kingston,"Kingston, NY",aaa_ny,metro,NY,3.8509,4.4120,4.8251,5.9660,3.8430,3.9141,4.2964,3.0608,3.7647,2026-11-30
+2026-11-30,NY-nassau-suffolk,"Nassau-Suffolk, NY",aaa_ny,metro,NY,3.7550,4.3278,4.6941,6.1635,3.7664,3.8709,4.2554,3.0157,3.8656,2026-11-30
+2026-11-30,NY-new-york,"New York, NY",aaa_ny,metro,NY,3.9018,4.4795,4.8670,6.3040,3.9090,4.0062,4.3816,3.1235,4.1690,2026-11-30
+2026-11-30,NY-rochester,"Rochester, NY",aaa_ny,metro,NY,4.0405,4.5277,4.9216,6.2010,4.0475,4.1227,4.3614,3.1791,3.9687,2026-11-30
+2026-11-30,NY-syracuse,"Syracuse, NY",aaa_ny,metro,NY,3.9102,4.4414,4.8674,6.1068,3.9249,4.0026,4.3123,3.0892,3.8640,2026-11-30
+2026-11-30,NY-utica-rome,"Utica-Rome, NY",aaa_ny,metro,NY,3.9512,4.5669,4.9890,5.9661,3.9595,4.0982,4.4079,3.2027,3.9271,2026-11-30
+2026-11-30,NY-watertown-fort-drum,"Watertown-Fort Drum, NY",aaa_ny,metro,NY,3.8430,4.3182,4.7844,6.1637,3.8523,3.9453,4.3977,3.1716,3.9594,2026-11-30
+2026-11-30,NY-white-plains,"White Plains, NY",aaa_ny,metro,NY,4.0381,4.7167,5.0879,6.2198,4.0476,4.1320,4.4966,3.2346,4.0694,2026-11-30
+2026-11-30,OH,Ohio,aaa_states,state,OH,2.8020,3.3241,3.8682,5.5457,,,,,,2026-11-30
+2026-11-30,OH-akron,"Akron, OH",aaa_oh,metro,OH,2.6431,3.1652,3.7185,5.5314,2.6547,2.8840,4.2537,2.5982,3.7737,2026-11-30
+2026-11-30,OH-belmont-county,"Belmont County, OH",aaa_oh,metro,OH,2.9440,3.5284,4.0286,5.5965,2.9472,3.2254,4.1580,2.6957,3.8120,2026-11-30
+2026-11-30,OH-canton-massillon,"Canton-Massillon, OH",aaa_oh,metro,OH,2.6674,3.1567,3.6949,5.5183,2.6862,2.9584,4.2869,2.5020,3.7681,2026-11-30
+2026-11-30,OH-cincinnati-oh-only,"Cincinnati (OH only), OH",aaa_oh,metro,OH,2.7921,3.2850,3.8483,5.4826,2.8127,3.0255,4.2067,2.7050,3.6917,2026-11-30
+2026-11-30,OH-cleveland-lorain-elyria,"Cleveland-Lorain-Elyria, OH",aaa_oh,metro,OH,2.8365,3.4143,3.9788,5.9072,2.8521,3.0655,4.2698,2.7294,3.8146,2026-11-30
+2026-11-30,OH-columbus,"Columbus, OH",aaa_oh,metro,OH,2.8595,3.3858,3.9351,5.8837,2.8782,3.1339,4.2676,2.6017,3.8177,2026-11-30
+2026-11-30,OH-dayton,"Dayton, OH",aaa_oh,metro,OH,2.7371,3.2747,3.8175,5.1792,2.7606,2.9878,4.1578,2.5532,3.6846,2026-11-30
+2026-11-30,OH-lawerence-county,"Lawerence County, OH",aaa_oh,metro,OH,3.1480,3.6607,4.1359,5.7500,3.1845,3.3585,4.1826,2.9361,3.8490,2026-11-30
+2026-11-30,OH-lima,"Lima, OH",aaa_oh,metro,OH,2.5318,3.0472,3.6121,5.0846,2.5267,2.7150,3.9914,2.4388,3.6940,2026-11-30
+2026-11-30,OH-mansfield,"Mansfield, OH",aaa_oh,metro,OH,2.7681,3.3087,3.7964,5.6952,2.7994,3.0153,4.2445,2.6879,3.7764,2026-11-30
+2026-11-30,OH-springfield,"Springfield, OH",aaa_oh,metro,OH,2.8300,3.3401,3.8342,5.0748,2.8633,3.1005,4.2182,2.5957,3.6404,2026-11-30
+2026-11-30,OH-steubenville-weirton-oh-only,"Steubenville-Weirton (OH only), OH",aaa_oh,metro,OH,3.1128,3.6790,4.1190,5.6957,3.1673,3.3797,4.2981,2.8283,3.8205,2026-11-30
+2026-11-30,OH-toledo,"Toledo, OH",aaa_oh,metro,OH,2.5370,3.0521,3.5770,4.9927,2.5690,2.8948,4.1711,2.6275,3.7207,2026-11-30
+2026-11-30,OH-youngstown-warren,"Youngstown-Warren, OH",aaa_oh,metro,OH,2.7305,3.2936,3.8274,5.5399,2.7499,3.0204,4.1515,2.5720,3.7698,2026-11-30
+2026-11-30,OK,Oklahoma,aaa_states,state,OK,2.9351,3.3475,3.6524,4.9967,,,,,,2026-11-30
+2026-11-30,OK-lawton,"Lawton, OK",aaa_ok,metro,OK,2.8440,3.2353,3.5578,5.0223,2.8353,2.8971,3.7288,2.2874,3.2833,2026-11-30
+2026-11-30,OK-le-flore-sequoyah,"Le Flore-Sequoyah, OK",aaa_ok,metro,OK,3.1060,3.5915,4.0947,5.1570,3.1082,3.3022,3.9204,2.5085,3.2690,2026-11-30
+2026-11-30,OK-oklahoma-city,"Oklahoma City, OK",aaa_ok,metro,OK,2.7574,3.2233,3.4825,4.8579,2.7834,2.9289,3.8145,2.3480,3.2323,2026-11-30
+2026-11-30,OK-tulsa,"Tulsa, OK",aaa_ok,metro,OK,2.9221,3.2215,3.5310,5.0353,2.9361,3.0733,3.7995,2.3725,3.4360,2026-11-30
+2026-11-30,OR,Oregon,aaa_states,state,OR,4.1543,4.3898,4.7083,6.1934,,,,,,2026-11-30
+2026-11-30,OR-albany,"Albany, OR",aaa_or,metro,OR,3.8073,4.0946,4.3709,5.9145,3.8164,3.9284,4.5347,3.5325,4.1318,2026-11-30
+2026-11-30,OR-bend,"Bend, OR",aaa_or,metro,OR,4.0776,4.3513,4.6211,6.1520,4.0847,4.2150,4.6892,3.7321,4.2184,2026-11-30
+2026-11-30,OR-corvallis,"Corvallis, OR",aaa_or,metro,OR,3.7737,3.9933,4.2340,6.0253,3.7699,3.8440,4.4490,3.4730,4.2033,2026-11-30
+2026-11-30,OR-eugene-springfield,"Eugene-Springfield, OR",aaa_or,metro,OR,4.0469,4.1911,4.4910,6.1418,4.0462,4.1567,4.8010,3.6103,4.2505,2026-11-30
+2026-11-30,OR-grants-pass,"Grants Pass, OR",aaa_or,metro,OR,4.2900,4.2033,4.5240,6.3640,4.3842,4.5255,5.0152,3.7731,4.2698,2026-11-30
+2026-11-30,OR-medford-ashland,"Medford-Ashland, OR",aaa_or,metro,OR,4.1635,4.2402,4.6229,6.2605,4.1718,4.2865,4.8374,3.7446,4.3370,2026-11-30
+2026-11-30,OR-pendleton,"Pendleton, OR",aaa_or,metro,OR,4.2028,4.4765,4.8035,6.0750,4.1990,4.3803,4.8470,3.7565,4.1559,2026-11-30
+2026-11-30,OR-portland-vancouver-or-only,"Portland-Vancouver (OR only), OR",aaa_or,metro,OR,4.2151,4.4689,4.7708,6.2791,4.2242,4.3541,4.8634,3.9313,4.4100,2026-11-30
+2026-11-30,OR-salem,"Salem, OR",aaa_or,metro,OR,3.9801,4.2178,4.6911,6.0750,3.9768,4.0877,4.7046,3.6934,4.3926,2026-11-30
+2026-11-30,PA,Pennsylvania,aaa_states,state,PA,3.9536,4.4505,4.8363,6.2182,,,,,,2026-11-30
+2026-11-30,PA-allentown-bethlehem-easton,"Allentown-Bethlehem-Easton, PA",aaa_pa,metro,PA,3.7301,4.2437,4.5994,6.1351,3.7327,3.8527,4.3105,3.1825,4.0551,2026-11-30
+2026-11-30,PA-altoona,"Altoona, PA",aaa_pa,metro,PA,3.8834,4.3015,4.7340,6.3063,3.8901,4.1168,4.4884,3.2642,4.0833,2026-11-30
+2026-11-30,PA-bloomsburg-berwick,"Bloomsburg-Berwick, PA",aaa_pa,metro,PA,3.6916,4.0765,4.4505,6.0650,3.7057,3.7745,4.2347,3.0808,4.0090,2026-11-30
+2026-11-30,PA-chambersburg-waynesboro,"Chambersburg-Waynesboro, PA",aaa_pa,metro,PA,3.7030,4.1294,4.5393,6.0320,3.7129,3.8657,4.1365,3.1165,4.1173,2026-11-30
+2026-11-30,PA-east-stroudsburg,"East Stroudsburg, PA",aaa_pa,metro,PA,3.8997,4.4193,4.8735,6.1618,3.9063,3.9849,4.3448,3.1675,4.0436,2026-11-30
+2026-11-30,PA-erie,"Erie, PA",aaa_pa,metro,PA,3.9383,4.3796,4.7926,6.1264,3.9401,4.0583,4.6642,3.2924,4.1798,2026-11-30
+2026-11-30,PA-gettysburg,"Gettysburg, PA",aaa_pa,metro,PA,3.9004,4.4135,4.8445,6.1253,3.9090,4.0233,4.3757,3.1873,4.0603,2026-11-30
+2026-11-30,PA-harrisburg,"Harrisburg, PA",aaa_pa,metro,PA,3.7556,4.2174,4.6127,6.1999,3.7706,3.9218,4.3032,3.1707,4.1368,2026-11-30
+2026-11-30,PA-johnstown,"Johnstown, PA",aaa_pa,metro,PA,4.1398,4.5508,4.9942,6.3265,4.1418,4.2344,4.4826,3.2543,4.0894,2026-11-30
+2026-11-30,PA-lancaster,"Lancaster, PA",aaa_pa,metro,PA,3.8374,4.3231,4.7083,6.2843,3.8519,4.0054,4.3838,3.2048,4.1157,2026-11-30
+2026-11-30,PA-lebanon,"Lebanon, PA",aaa_pa,metro,PA,3.7516,4.2006,4.6338,6.0443,3.7470,3.9026,4.3113,3.2053,4.1637,2026-11-30
+2026-11-30,PA-mercer-county,"Mercer County, PA",aaa_pa,metro,PA,4.1706,4.6890,5.1196,6.4574,4.1647,4.2655,4.6856,3.3273,4.1319,2026-11-30
+2026-11-30,PA-philadelphia-pa-only,"Philadelphia (PA only), PA",aaa_pa,metro,PA,3.9163,4.5066,4.8229,6.2078,3.9279,4.0223,4.3673,3.1872,4.0837,2026-11-30
+2026-11-30,PA-pittsburgh,"Pittsburgh, PA",aaa_pa,metro,PA,4.2380,4.7290,5.1656,6.3929,4.2474,4.3635,4.6506,3.3208,4.1272,2026-11-30
+2026-11-30,PA-reading,"Reading, PA",aaa_pa,metro,PA,3.8885,4.3267,4.6844,6.1543,3.8907,4.0103,4.4142,3.2265,4.1284,2026-11-30
+2026-11-30,PA-scranton-wilkes-barre-hazleton,"Scranton--Wilkes-Barre--Hazleton, PA",aaa_pa,metro,PA,3.8561,4.2666,4.6924,6.1601,3.8641,3.9553,4.3773,3.1606,4.0875,2026-11-30
+2026-11-30,PA-state-college,"State College, PA",aaa_pa,metro,PA,3.9882,4.4368,4.8233,6.1790,3.9950,4.1338,4.4971,3.3186,4.1313,2026-11-30
+2026-11-30,PA-williamsport,"Williamsport, PA",aaa_pa,metro,PA,3.8235,4.2598,4.6629,6.2181,3.8427,3.8895,4.3917,3.0555,4.0003,2026-11-30
+2026-11-30,PA-york,"York, PA",aaa_pa,metro,PA,3.8992,4.3400,4.7010,6.1845,3.9057,4.0113,4.3727,3.1993,4.1115,2026-11-30
+2026-11-30,RI,Rhode Island,aaa_states,state,RI,3.5899,4.3531,4.7422,5.7366,,,,,,2026-11-30
+2026-11-30,RI-providence-fall-river-warwick-ri-only,"Providence-Fall River-Warwick (RI only), RI",aaa_ri,metro,RI,3.5899,4.3531,4.7422,5.7366,3.5850,3.6906,4.1185,3.0123,3.8710,2026-11-30
+2026-11-30,SC,South Carolina,aaa_states,state,SC,3.0951,3.5180,3.9464,5.1430,,,,,,2026-11-30
+2026-11-30,SC-aiken-edgfield-county,"Aiken-Edgfield County, SC",aaa_sc,metro,SC,2.9874,3.4497,3.8329,5.1975,3.0006,3.0567,3.6756,2.7224,3.3375,2026-11-30
+2026-11-30,SC-charleston-north-charleston,"Charleston-North Charleston, SC",aaa_sc,metro,SC,3.1083,3.5356,3.9649,5.1993,3.1206,3.2260,3.7858,2.6588,3.4821,2026-11-30
+2026-11-30,SC-columbia,"Columbia, SC",aaa_sc,metro,SC,3.0989,3.5196,3.9363,5.1888,3.1080,3.1863,3.7127,2.7149,3.4364,2026-11-30
+2026-11-30,SC-florence,"Florence, SC",aaa_sc,metro,SC,3.1325,3.6305,4.0471,5.0647,3.1278,3.2005,3.7780,2.6190,3.4975,2026-11-30
+2026-11-30,SC-greenville,"Greenville, SC",aaa_sc,metro,SC,2.9942,3.3871,3.7818,5.0592,3.0158,3.1425,3.5456,2.6739,3.3852,2026-11-30
+2026-11-30,SC-hilton-head-bluffton,"Hilton Head-Bluffton, SC",aaa_sc,metro,SC,3.4680,3.9600,4.3668,5.5255,3.4728,3.5342,3.8714,2.7627,3.4871,2026-11-30
+2026-11-30,SC-myrtle-beach,"Myrtle Beach, SC",aaa_sc,metro,SC,3.0149,3.4737,3.9054,5.1464,3.0284,3.1399,3.6754,2.5461,3.3434,2026-11-30
+2026-11-30,SC-rock-hill,"Rock Hill, SC",aaa_sc,metro,SC,2.9507,3.3862,3.7990,5.0869,2.9573,3.0589,3.6136,2.6524,3.4538,2026-11-30
+2026-11-30,SC-spartanburg,"Spartanburg, SC",aaa_sc,metro,SC,2.9690,3.3346,3.7807,4.8821,2.9742,3.0954,3.6062,2.6937,3.4061,2026-11-30
+2026-11-30,SC-sumter,"Sumter, SC",aaa_sc,metro,SC,3.3053,3.6590,4.2683,5.4430,3.3359,3.4433,3.9408,2.7027,3.4150,2026-11-30
+2026-11-30,SD,South Dakota,aaa_states,state,SD,3.2577,3.5682,4.0963,5.1222,,,,,,2026-11-30
+2026-11-30,SD-north-sioux-city,"North Sioux City, SD",aaa_sd,metro,SD,3.0610,3.2140,3.5823,4.9490,3.0845,3.2990,4.0765,2.6982,3.3323,2026-11-30
+2026-11-30,SD-rapid-city,"Rapid City, SD",aaa_sd,metro,SD,3.3655,3.5576,4.1714,5.2510,3.3877,3.5692,4.1633,2.7827,3.6692,2026-11-30
+2026-11-30,SD-sioux-falls,"Sioux Falls, SD",aaa_sd,metro,SD,3.0874,3.6169,4.0773,4.8637,3.1097,3.2908,4.0867,2.5600,3.3713,2026-11-30
+2026-11-30,TN,Tennessee,aaa_states,state,TN,3.1467,3.6013,4.0001,5.3736,,,,,,2026-11-30
+2026-11-30,TN-chattanooga-tn-only,"Chattanooga (TN only), TN",aaa_tn,metro,TN,2.9509,3.4021,3.7443,5.0158,2.9682,3.0404,3.5801,2.5261,3.2588,2026-11-30
+2026-11-30,TN-clarksville-hopkinsville-tn-only,"Clarksville-Hopkinsville (TN only), TN",aaa_tn,metro,TN,2.8489,3.2793,3.6724,5.2437,2.8626,2.9565,3.5812,2.5139,3.4788,2026-11-30
+2026-11-30,TN-cleveland,"Cleveland, TN",aaa_tn,metro,TN,3.0855,3.5654,3.9540,5.2151,3.0876,3.0908,3.6393,2.5609,3.4239,2026-11-30
+2026-11-30,TN-jackson,"Jackson, TN",aaa_tn,metro,TN,3.3651,3.8642,4.2107,5.2670,3.3672,3.4547,3.8705,2.6711,3.5594,2026-11-30
+2026-11-30,TN-johnson-city,"Johnson City, TN",aaa_tn,metro,TN,3.1849,3.6227,4.0076,5.4611,3.1968,3.3085,3.7090,2.6315,3.3595,2026-11-30
+2026-11-30,TN-kingsport-bristol,"Kingsport-Bristol, TN",aaa_tn,metro,TN,3.1326,3.5354,3.9412,5.4114,3.1313,3.2040,3.7189,2.5815,3.3507,2026-11-30
+2026-11-30,TN-knoxville,"Knoxville, TN",aaa_tn,metro,TN,3.1504,3.5184,3.9731,5.4673,3.1640,3.2927,3.7323,2.5909,3.3599,2026-11-30
+2026-11-30,TN-memphis-tn-only,"Memphis (TN only), TN",aaa_tn,metro,TN,3.3390,3.9971,4.3907,5.4439,3.3459,3.4563,3.8820,2.6423,3.4886,2026-11-30
+2026-11-30,TN-morristown,"Morristown, TN",aaa_tn,metro,TN,3.1229,3.5134,3.9811,5.3729,3.1426,3.3046,3.6821,2.5731,3.3521,2026-11-30
+2026-11-30,TN-nashville,"Nashville, TN",aaa_tn,metro,TN,3.0558,3.5479,3.9641,5.4263,3.0686,3.1876,3.7357,2.6619,3.5411,2026-11-30
+2026-11-30,TX,Texas,aaa_states,state,TX,3.0411,3.5509,3.9279,5.0516,,,,,,2026-11-30
+2026-11-30,TX-abilene,"Abilene, TX",aaa_tx,metro,TX,3.0027,3.3754,3.7176,5.0067,3.0002,3.0778,3.7482,2.6203,3.3248,2026-11-30
+2026-11-30,TX-amarillo,"Amarillo, TX",aaa_tx,metro,TX,2.8880,3.2682,3.6364,4.9130,2.8958,3.0495,3.9781,2.4459,3.2765,2026-11-30
+2026-11-30,TX-austin-san-marcos,"Austin-San Marcos, TX",aaa_tx,metro,TX,2.9778,3.4691,3.8175,4.9904,3.0014,2.9437,3.7368,2.6018,3.1976,2026-11-30
+2026-11-30,TX-beaumont-port-arthur,"Beaumont-Port Arthur, TX",aaa_tx,metro,TX,3.1272,3.6430,4.0525,5.1041,3.1362,3.2533,3.7152,2.5195,3.1558,2026-11-30
+2026-11-30,TX-brownsville-harlingen,"Brownsville-Harlingen, TX",aaa_tx,metro,TX,2.9588,3.5360,3.9377,4.8077,2.9983,3.0446,3.5063,2.5470,3.2811,2026-11-30
+2026-11-30,TX-college-station-bryan,"College Station-Bryan, TX",aaa_tx,metro,TX,3.1552,3.6919,4.1033,5.2956,3.1593,3.2532,3.7576,2.6132,3.2761,2026-11-30
+2026-11-30,TX-corpus-christi,"Corpus Christi, TX",aaa_tx,metro,TX,2.9304,3.5228,3.9097,4.7659,2.9722,2.9627,3.5986,2.5613,3.2630,2026-11-30
+2026-11-30,TX-dallas,"Dallas, TX",aaa_tx,metro,TX,2.9887,3.4410,3.7903,5.0519,2.9867,2.9474,3.5540,2.6313,3.2309,2026-11-30
+2026-11-30,TX-el-paso,"El Paso, TX",aaa_tx,metro,TX,3.3400,3.8444,4.1606,5.1779,3.3547,3.5567,4.0802,2.6932,3.4038,2026-11-30
+2026-11-30,TX-fort-worth-arlington,"Fort Worth-Arlington, TX",aaa_tx,metro,TX,2.9912,3.4369,3.8000,5.0515,2.9837,2.9601,3.5730,2.6399,3.2313,2026-11-30
+2026-11-30,TX-galveston-texas-city,"Galveston-Texas City, TX",aaa_tx,metro,TX,3.0652,3.6069,4.0255,5.1047,3.0555,3.1801,3.6764,2.5482,3.1805,2026-11-30
+2026-11-30,TX-houston,"Houston, TX",aaa_tx,metro,TX,3.0759,3.7272,4.1544,5.1076,3.0849,3.1872,3.6580,2.5324,3.1503,2026-11-30
+2026-11-30,TX-killeen-temple-fort-hood,"Killeen-Temple-Fort Hood, TX",aaa_tx,metro,TX,2.9878,3.3973,3.7886,4.8575,3.0052,2.9717,3.7531,2.5325,3.1623,2026-11-30
+2026-11-30,TX-laredo,"Laredo, TX",aaa_tx,metro,TX,2.8671,3.4226,3.8149,4.8894,2.8983,3.0008,3.5190,2.5484,3.2918,2026-11-30
+2026-11-30,TX-longview,"Longview, TX",aaa_tx,metro,TX,3.0792,3.6004,3.9528,5.1234,3.0859,3.1830,3.6990,2.5616,3.2653,2026-11-30
+2026-11-30,TX-lubbock,"Lubbock, TX",aaa_tx,metro,TX,2.9358,3.4773,3.7976,5.1320,2.9403,3.0781,3.8833,2.3195,3.1622,2026-11-30
+2026-11-30,TX-mcallen-edinburg-mission,"McAllen-Edinburg-Mission, TX",aaa_tx,metro,TX,2.9055,3.4682,3.8996,4.7238,2.9392,3.0104,3.4516,2.5135,3.2482,2026-11-30
+2026-11-30,TX-midland,"Midland, TX",aaa_tx,metro,TX,2.8931,3.4928,3.7648,5.0856,2.9024,3.0161,3.6073,2.5004,3.3208,2026-11-30
+2026-11-30,TX-odessa,"Odessa, TX",aaa_tx,metro,TX,2.9496,3.5140,3.8040,5.1245,2.9532,3.0758,3.6105,2.4937,3.3551,2026-11-30
+2026-11-30,TX-san-angelo,"San Angelo, TX",aaa_tx,metro,TX,3.0708,3.6220,3.8020,5.1280,3.0967,3.1661,3.6366,2.3995,3.2250,2026-11-30
+2026-11-30,TX-san-antonio,"San Antonio, TX",aaa_tx,metro,TX,2.9398,3.4367,3.8079,4.8787,2.9783,2.9204,3.7270,2.5479,3.1546,2026-11-30
+2026-11-30,TX-sherman-denison,"Sherman-Denison, TX",aaa_tx,metro,TX,2.9137,3.2961,3.6538,5.0304,2.9294,2.9009,3.4660,2.5171,3.1647,2026-11-30
+2026-11-30,TX-texarkana-tx-only,"Texarkana (TX only), TX",aaa_tx,metro,TX,3.2725,3.7581,4.1663,5.2294,3.2673,3.3908,3.8245,2.5614,3.3142,2026-11-30
+2026-11-30,TX-tyler,"Tyler, TX",aaa_tx,metro,TX,3.0354,3.4688,3.7834,5.0984,3.0504,3.1935,3.6445,2.4816,3.2030,2026-11-30
+2026-11-30,TX-victoria,"Victoria, TX",aaa_tx,metro,TX,3.0381,3.5431,3.9104,4.9064,3.0401,3.1750,3.6118,2.5194,3.1851,2026-11-30
+2026-11-30,TX-waco,"Waco, TX",aaa_tx,metro,TX,2.9296,3.3409,3.7087,4.8605,2.9638,2.9922,3.7730,2.6244,3.2060,2026-11-30
+2026-11-30,TX-wichita-falls,"Wichita Falls, TX",aaa_tx,metro,TX,3.1841,3.6579,4.1203,5.1537,3.1877,3.3156,3.8395,2.4703,3.2754,2026-11-30
+2026-11-30,US,United States (national average),aaa_states,national,,3.5065,,,,,,,,,2026-11-30
+2026-11-30,UT,Utah,aaa_states,state,UT,3.6246,3.8972,4.1504,5.6924,,,,,,2026-11-30
+2026-11-30,UT-logan,"Logan, UT",aaa_ut,metro,UT,3.8203,4.1068,4.3578,5.7963,3.8374,3.9990,4.5699,3.1534,3.7285,2026-11-30
+2026-11-30,UT-ogden,"Ogden, UT",aaa_ut,metro,UT,3.5352,3.8412,4.0873,5.6514,3.5439,3.7365,4.5134,3.0126,3.6725,2026-11-30
+2026-11-30,UT-provo-orem,"Provo-Orem, UT",aaa_ut,metro,UT,3.5044,3.7978,4.0609,5.6621,3.5314,3.7632,4.5307,2.9844,3.6723,2026-11-30
+2026-11-30,UT-salt-lake-city,"Salt Lake City, UT",aaa_ut,metro,UT,3.3668,3.6708,3.9191,5.6022,3.3900,3.5667,4.5319,2.9756,3.6839,2026-11-30
+2026-11-30,UT-st-george,"St. George, UT",aaa_ut,metro,UT,3.9419,4.1970,4.4864,5.8318,3.9339,4.1305,4.7771,3.2734,3.7084,2026-11-30
+2026-11-30,VA,Virginia,aaa_states,state,VA,3.4769,3.9953,4.3914,5.7805,,,,,,2026-11-30
+2026-11-30,VA-blacksburg-christiansburg-radford,"Blacksburg-Christiansburg-Radford, VA",aaa_va,metro,VA,3.2753,3.7659,4.1410,5.5539,3.2792,3.4152,3.9587,2.7714,3.6199,2026-11-30
+2026-11-30,VA-bristol-scott-washington,"Bristol-Scott-Washington, VA",aaa_va,metro,VA,3.3693,3.8084,4.1305,5.4945,3.3754,3.4513,3.9911,2.7887,3.5590,2026-11-30
+2026-11-30,VA-charlottesville,"Charlottesville, VA",aaa_va,metro,VA,3.5291,3.9910,4.4085,5.8488,3.5406,3.6207,4.0153,2.9286,3.7420,2026-11-30
+2026-11-30,VA-fredericksburg,"Fredericksburg, VA",aaa_va,metro,VA,3.5509,3.9825,4.4024,5.8624,3.5623,3.6140,3.9557,2.8598,3.7890,2026-11-30
+2026-11-30,VA-harrisonburg,"Harrisonburg, VA",aaa_va,metro,VA,3.1221,3.5196,3.8933,5.5983,3.1363,3.2707,3.8367,2.8129,3.6011,2026-11-30
+2026-11-30,VA-lynchburg,"Lynchburg, VA",aaa_va,metro,VA,3.3155,3.7439,4.1710,5.6687,3.3286,3.4677,3.9232,2.7414,3.6192,2026-11-30
+2026-11-30,VA-norfolk-virginia-beach-newport-news,"Norfolk-Virginia Beach-Newport News, VA",aaa_va,metro,VA,3.5943,4.0700,4.4744,5.8749,3.5953,3.6821,4.0326,2.8996,3.7072,2026-11-30
+2026-11-30,VA-richmond-petersburg,"Richmond-Petersburg, VA",aaa_va,metro,VA,3.4473,3.9568,4.3369,5.7033,3.4547,3.5548,3.9674,2.9154,3.7298,2026-11-30
+2026-11-30,VA-roanoke,"Roanoke, VA",aaa_va,metro,VA,3.2751,3.8040,4.2289,5.6285,3.2846,3.3997,3.9211,2.7518,3.6533,2026-11-30
+2026-11-30,VA-staunton-waynesboro,"Staunton-Waynesboro, VA",aaa_va,metro,VA,3.1697,3.5723,4.0124,5.5399,3.1771,3.2430,3.7660,2.7380,3.5505,2026-11-30
+2026-11-30,VA-washington-dc-va-only,"Washington, DC, (VA Only), VA",aaa_va,metro,VA,3.6751,4.2341,4.6072,5.9969,3.6858,3.7575,4.0812,2.8848,3.7710,2026-11-30
+2026-11-30,VA-winchester,"Winchester, VA",aaa_va,metro,VA,3.1043,3.4887,3.8972,5.7179,3.1209,3.2565,3.8086,2.7446,3.6548,2026-11-30
+2026-11-30,VT,Vermont,aaa_states,state,VT,3.8114,4.4141,4.8754,5.8471,,,,,,2026-11-30
+2026-11-30,VT-burlington,"Burlington, VT",aaa_vt,metro,VT,3.7981,4.3828,4.8511,5.8359,3.8119,3.9266,4.3691,3.1884,3.9033,2026-11-30
+2026-11-30,WA,Washington,aaa_states,state,WA,4.5203,4.7761,5.0287,6.6605,,,,,,2026-11-30
+2026-11-30,WA-bellingham,"Bellingham, WA",aaa_wa,metro,WA,4.3235,4.6237,4.9674,6.2480,4.3535,4.4589,5.0331,3.9387,4.6754,2026-11-30
+2026-11-30,WA-bremerton,"Bremerton, WA",aaa_wa,metro,WA,4.6757,4.8928,5.1537,6.7886,4.6716,4.7703,5.3529,4.1876,4.9361,2026-11-30
+2026-11-30,WA-clarkson,"Clarkson, WA",aaa_wa,metro,WA,3.8990,0.0000,4.4590,5.8990,4.0323,4.2490,4.8957,3.5640,3.8490,2026-11-30
+2026-11-30,WA-longview,"Longview, WA",aaa_wa,metro,WA,4.4181,4.6931,5.0714,6.5815,4.4266,4.5594,5.1126,4.1670,4.8779,2026-11-30
+2026-11-30,WA-mount-vernon-anacortes,"Mount Vernon-Anacortes, WA",aaa_wa,metro,WA,4.2768,4.5721,4.6853,6.3690,4.3155,4.4390,4.9384,3.9157,4.5942,2026-11-30
+2026-11-30,WA-olympia,"Olympia, WA",aaa_wa,metro,WA,4.4097,4.4787,4.7609,6.6929,4.4127,4.5574,5.1588,4.1093,5.1137,2026-11-30
+2026-11-30,WA-richland-kennewick-pasco,"Richland-Kennewick-Pasco, WA",aaa_wa,metro,WA,4.5557,4.8663,5.1635,6.6587,4.5613,4.7210,5.1034,3.8162,4.6763,2026-11-30
+2026-11-30,WA-seattle-bellevue-everett,"Seattle-Bellevue-Everett, WA",aaa_wa,metro,WA,4.7281,4.9232,5.1632,6.7577,4.7359,4.8569,5.4028,4.4244,5.0608,2026-11-30
+2026-11-30,WA-spokane,"Spokane, WA",aaa_wa,metro,WA,3.9547,4.2540,4.6001,6.5052,3.9691,4.1532,4.9126,3.7769,4.6646,2026-11-30
+2026-11-30,WA-tacoma,"Tacoma, WA",aaa_wa,metro,WA,4.5516,4.7794,5.0114,6.7044,4.5808,4.6846,5.2481,4.2235,4.9879,2026-11-30
+2026-11-30,WA-vancouver,"Vancouver, WA",aaa_wa,metro,WA,4.3720,4.5967,4.8850,6.5748,4.3895,4.5443,5.0765,4.1461,4.7478,2026-11-30
+2026-11-30,WA-walla-walla,"Walla Walla, WA",aaa_wa,metro,WA,4.5866,5.0190,5.2750,6.9510,4.5990,4.7142,5.2962,4.0515,4.9676,2026-11-30
+2026-11-30,WA-wenatchee,"Wenatchee, WA",aaa_wa,metro,WA,4.2873,4.4857,4.6901,6.6708,4.2677,4.4187,5.0926,3.9590,4.8240,2026-11-30
+2026-11-30,WA-yakima,"Yakima, WA",aaa_wa,metro,WA,4.2373,4.7258,5.0242,6.5738,4.2670,4.3881,5.0582,3.9349,4.7375,2026-11-30
+2026-11-30,WI,Wisconsin,aaa_states,state,WI,3.2034,3.8149,4.3565,5.4463,,,,,,2026-11-30
+2026-11-30,WI-appleton,"Appleton, WI",aaa_wi,metro,WI,3.1467,3.8117,4.3371,5.4567,3.1613,3.2990,4.2264,2.6645,3.5600,2026-11-30
+2026-11-30,WI-eau-claire,"Eau Claire, WI",aaa_wi,metro,WI,2.9406,3.4078,3.9178,5.4584,2.9617,3.1029,4.0195,2.5634,3.6902,2026-11-30
+2026-11-30,WI-fond-du-lac,"Fond du Lac, WI",aaa_wi,metro,WI,3.1481,3.7921,4.4036,5.2945,3.1642,3.3169,4.2561,2.6581,3.5627,2026-11-30
+2026-11-30,WI-green-bay,"Green Bay, WI",aaa_wi,metro,WI,3.2202,3.9009,4.4417,5.4354,3.2371,3.4740,4.3595,2.7250,3.6804,2026-11-30
+2026-11-30,WI-janesville-beloit,"Janesville-Beloit, WI",aaa_wi,metro,WI,3.0481,3.7090,4.3073,5.3346,3.0500,3.1832,4.4067,2.6007,3.5616,2026-11-30
+2026-11-30,WI-kenosha-county,"Kenosha County, WI",aaa_wi,metro,WI,3.0367,3.6816,4.1473,5.6518,3.0611,3.1772,4.2933,2.6242,3.7793,2026-11-30
+2026-11-30,WI-la-crosse-wi-only,"La Crosse (WI only), WI",aaa_wi,metro,WI,3.1248,3.5990,4.3564,5.2790,3.1187,3.2893,4.1687,2.5265,3.6695,2026-11-30
+2026-11-30,WI-madison,"Madison, WI",aaa_wi,metro,WI,3.1846,3.8635,4.4262,5.4287,3.1947,3.3361,4.3851,2.6953,3.5455,2026-11-30
+2026-11-30,WI-milwaukee-waukesha,"Milwaukee-Waukesha, WI",aaa_wi,metro,WI,3.2088,3.8109,4.3012,5.5599,3.2295,3.3697,4.3879,2.6435,3.5744,2026-11-30
+2026-11-30,WI-oshkosh,"Oshkosh, WI",aaa_wi,metro,WI,3.2127,3.8477,4.4290,5.5179,3.2261,3.3937,4.2968,2.6538,3.4371,2026-11-30
+2026-11-30,WI-pierce-st-croix-county,"Pierce -St. Croix County, WI",aaa_wi,metro,WI,3.3881,3.8565,4.3405,5.6824,3.4012,3.5332,4.2247,2.6983,3.7938,2026-11-30
+2026-11-30,WI-racine,"Racine, WI",aaa_wi,metro,WI,3.1348,3.7148,4.2987,5.4117,3.1429,3.3046,4.2967,2.6312,3.5760,2026-11-30
+2026-11-30,WI-sheboygan,"Sheboygan, WI",aaa_wi,metro,WI,3.0469,3.7540,4.2314,5.4521,3.0550,3.1525,4.3725,2.6994,3.5695,2026-11-30
+2026-11-30,WI-superior,"Superior, WI",aaa_wi,metro,WI,3.1132,3.4740,4.0908,5.4540,3.1153,3.3485,4.2437,2.5519,3.9740,2026-11-30
+2026-11-30,WI-wausau,"Wausau, WI",aaa_wi,metro,WI,3.4795,4.3168,4.7258,5.5361,3.4752,3.6618,4.3795,2.5956,3.6168,2026-11-30
+2026-11-30,WV,West Virginia,aaa_states,state,WV,3.5458,3.9450,4.3851,5.8849,,,,,,2026-11-30
+2026-11-30,WV-beckley,"Beckley, WV",aaa_wv,metro,WV,3.6038,4.0316,4.4316,5.6978,3.5975,3.8833,4.2435,2.9746,3.6797,2026-11-30
+2026-11-30,WV-charleston,"Charleston, WV",aaa_wv,metro,WV,3.4847,3.8869,4.3703,5.8572,3.5051,3.7250,4.2092,2.9583,3.7404,2026-11-30
+2026-11-30,WV-hampshire-county,"Hampshire County, WV",aaa_wv,metro,WV,3.5035,3.7990,4.1990,5.4490,3.5640,3.6940,4.2267,3.0410,3.5740,2026-11-30
+2026-11-30,WV-huntington,"Huntington, WV",aaa_wv,metro,WV,3.3566,3.7371,4.2004,5.9558,3.3846,3.6131,4.1612,2.8826,3.7892,2026-11-30
+2026-11-30,WV-jefferson-county,"Jefferson County, WV",aaa_wv,metro,WV,3.3554,3.8023,4.1802,5.7015,3.3590,3.5245,4.0994,2.8095,3.8475,2026-11-30
+2026-11-30,WV-mineral-county,"Mineral County, WV",aaa_wv,metro,WV,3.4030,3.4590,3.8590,5.4690,3.3253,3.5140,4.1465,2.8415,3.5290,2026-11-30
+2026-11-30,WV-morgantown,"Morgantown, WV",aaa_wv,metro,WV,3.8934,4.3390,4.8059,6.0587,3.8950,3.9808,4.2521,2.9039,3.9861,2026-11-30
+2026-11-30,WV-parkersburg-marietta-wv-only,"Parkersburg-Marietta (WV only), WV",aaa_wv,metro,WV,3.5629,4.0340,4.4657,6.2306,3.5638,3.6947,4.1692,2.8610,3.7325,2026-11-30
+2026-11-30,WV-steubenville-weirton-wv-only,"Steubenville-Weirton (WV only), WV",aaa_wv,metro,WV,3.3050,3.6979,4.2390,5.7968,3.3026,3.4698,4.1836,2.9307,3.8998,2026-11-30
+2026-11-30,WV-washington-dc-wv-only,"Washington, DC (WV Only), WV",aaa_wv,metro,WV,3.2790,3.6986,4.0871,5.3101,3.2932,3.4061,4.0505,2.8654,3.7180,2026-11-30
+2026-11-30,WV-wheeling-wv-only,"Wheeling (WV only), WV",aaa_wv,metro,WV,3.0997,3.5235,3.9764,5.5869,3.0959,3.2126,4.0993,2.7927,3.7409,2026-11-30
+2026-11-30,WY,Wyoming,aaa_states,state,WY,3.5747,3.8788,4.1998,5.6629,,,,,,2026-11-30
+2026-11-30,WY-casper,"Casper, WY",aaa_wy,metro,WY,3.2580,3.5784,4.0057,5.5332,3.2504,3.4293,4.0884,2.3357,3.3269,2026-11-30
+2026-11-30,WY-cheyenne,"Cheyenne, WY",aaa_wy,metro,WY,3.1067,3.4342,3.7242,5.4207,3.1126,3.2823,4.1852,2.5868,3.5797,2026-11-30
