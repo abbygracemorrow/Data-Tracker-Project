@@ -1,17 +1,17 @@
 {
-  "run_time": "2026-11-30T23:50:04Z",
+  "run_time": "2026-12-02T13:01:49Z",
   "first_run_date": "2026-11-10",
-  "days_with_success": 21,
-  "latest_date": "2026-11-30",
-  "previous_date": "2026-11-29",
-  "items": 554,
-  "new_today": [],
-  "gone_today": [
+  "days_with_success": 22,
+  "latest_date": "2026-12-02",
+  "previous_date": "2026-11-30",
+  "items": 555,
+  "new_today": [
     {
       "item_id": "IL-alexander-county",
       "item": "Alexander County, IL"
     }
   ],
+  "gone_today": [],
   "sources": [
     {
       "name": "aaa_states",
@@ -91,7 +91,7 @@
     {
       "name": "aaa_il",
       "ok": true,
-      "count": 16
+      "count": 17
     },
     {
       "name": "aaa_in",
