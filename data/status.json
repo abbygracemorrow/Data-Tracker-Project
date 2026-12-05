@@ -1,272 +1,2429 @@
 {
-  "run_time": "2026-12-04T19:31:30Z",
+  "run_time": "2026-12-05T19:00:09Z",
   "first_run_date": "2026-11-10",
-  "days_with_success": 24,
-  "latest_date": "2026-12-04",
-  "previous_date": "2026-12-03",
-  "items": 555,
+  "days_with_success": 25,
+  "latest_date": "2026-12-05",
+  "previous_date": "2026-12-04",
+  "items": 29,
   "new_today": [],
-  "gone_today": [],
+  "gone_today": [
+    {
+      "item_id": "AK",
+      "item": "Alaska"
+    },
+    {
+      "item_id": "AK-anchorage",
+      "item": "Anchorage, AK"
+    },
+    {
+      "item_id": "AK-fairbanks",
+      "item": "Fairbanks, AK"
+    },
+    {
+      "item_id": "AK-juneau",
+      "item": "Juneau, AK"
+    },
+    {
+      "item_id": "AL",
+      "item": "Alabama"
+    },
+    {
+      "item_id": "AL-anniston-oxford",
+      "item": "Anniston-Oxford, AL"
+    },
+    {
+      "item_id": "AL-auburn",
+      "item": "Auburn, AL"
+    },
+    {
+      "item_id": "AL-birmingham",
+      "item": "Birmingham, AL"
+    },
+    {
+      "item_id": "AL-daphne-fairhope-foley",
+      "item": "Daphne-Fairhope-Foley, AL"
+    },
+    {
+      "item_id": "AL-decatur",
+      "item": "Decatur, AL"
+    },
+    {
+      "item_id": "AL-dothan",
+      "item": "Dothan, AL"
+    },
+    {
+      "item_id": "AL-florence-muscle-shoals",
+      "item": "Florence-Muscle Shoals, AL"
+    },
+    {
+      "item_id": "AL-gadsden",
+      "item": "Gadsden, AL"
+    },
+    {
+      "item_id": "AL-huntsville",
+      "item": "Huntsville, AL"
+    },
+    {
+      "item_id": "AL-mobile",
+      "item": "Mobile, AL"
+    },
+    {
+      "item_id": "AL-montgomery",
+      "item": "Montgomery, AL"
+    },
+    {
+      "item_id": "AL-russell-county",
+      "item": "Russell County, AL"
+    },
+    {
+      "item_id": "AL-tuscaloosa",
+      "item": "Tuscaloosa, AL"
+    },
+    {
+      "item_id": "AR",
+      "item": "Arkansas"
+    },
+    {
+      "item_id": "AR-fayetteville-springdale-rogers",
+      "item": "Fayetteville-Springdale-Rogers, AR"
+    },
+    {
+      "item_id": "AR-fort-smith-ar-only",
+      "item": "Fort Smith (AR only), AR"
+    },
+    {
+      "item_id": "AR-hot-springs",
+      "item": "Hot Springs, AR"
+    },
+    {
+      "item_id": "AR-jonesboro",
+      "item": "Jonesboro, AR"
+    },
+    {
+      "item_id": "AR-little-rock-north-little-rock",
+      "item": "Little Rock-North Little Rock, AR"
+    },
+    {
+      "item_id": "AR-pine-bluff",
+      "item": "Pine Bluff, AR"
+    },
+    {
+      "item_id": "AR-texarkana-ar-only",
+      "item": "Texarkana (AR only), AR"
+    },
+    {
+      "item_id": "AR-west-memphis",
+      "item": "West Memphis, AR"
+    },
+    {
+      "item_id": "AZ",
+      "item": "Arizona"
+    },
+    {
+      "item_id": "AZ-east-valley",
+      "item": "East Valley, AZ"
+    },
+    {
+      "item_id": "AZ-flagstaff",
+      "item": "Flagstaff, AZ"
+    },
+    {
+      "item_id": "AZ-glendale",
+      "item": "Glendale, AZ"
+    },
+    {
+      "item_id": "AZ-lake-havasu-kingman",
+      "item": "Lake Havasu-Kingman, AZ"
+    },
+    {
+      "item_id": "AZ-peoria",
+      "item": "Peoria, AZ"
+    },
+    {
+      "item_id": "AZ-phoenix-mesa",
+      "item": "Phoenix-Mesa, AZ"
+    },
+    {
+      "item_id": "AZ-phoenix-proper",
+      "item": "Phoenix Proper, AZ"
+    },
+    {
+      "item_id": "AZ-pima-county",
+      "item": "Pima County, AZ"
+    },
+    {
+      "item_id": "AZ-prescott",
+      "item": "Prescott, AZ"
+    },
+    {
+      "item_id": "AZ-scottsdale",
+      "item": "Scottsdale, AZ"
+    },
+    {
+      "item_id": "AZ-sierra-vista-douglas",
+      "item": "Sierra Vista-Douglas, AZ"
+    },
+    {
+      "item_id": "AZ-tucson",
+      "item": "Tucson, AZ"
+    },
+    {
+      "item_id": "AZ-west-valley",
+      "item": "West Valley, AZ"
+    },
+    {
+      "item_id": "AZ-yuma",
+      "item": "Yuma, AZ"
+    },
+    {
+      "item_id": "CA",
+      "item": "California"
+    },
+    {
+      "item_id": "CA-bakersfield",
+      "item": "Bakersfield, CA"
+    },
+    {
+      "item_id": "CA-chico-paradise",
+      "item": "Chico-Paradise, CA"
+    },
+    {
+      "item_id": "CA-el-centro",
+      "item": "El Centro, CA"
+    },
+    {
+      "item_id": "CA-fresno",
+      "item": "Fresno, CA"
+    },
+    {
+      "item_id": "CA-hanford-corcoran",
+      "item": "Hanford-Corcoran, CA"
+    },
+    {
+      "item_id": "CA-los-angeles-long-beach",
+      "item": "Los Angeles-Long Beach, CA"
+    },
+    {
+      "item_id": "CA-madera-chowchilla",
+      "item": "Madera-Chowchilla, CA"
+    },
+    {
+      "item_id": "CA-merced",
+      "item": "Merced, CA"
+    },
+    {
+      "item_id": "CA-modesto",
+      "item": "Modesto, CA"
+    },
+    {
+      "item_id": "CA-napa",
+      "item": "Napa, CA"
+    },
+    {
+      "item_id": "CA-oakland",
+      "item": "Oakland, CA"
+    },
+    {
+      "item_id": "CA-orange-county",
+      "item": "Orange County, CA"
+    },
+    {
+      "item_id": "CA-redding",
+      "item": "Redding, CA"
+    },
+    {
+      "item_id": "CA-riverside",
+      "item": "Riverside, CA"
+    },
+    {
+      "item_id": "CA-sacramento",
+      "item": "Sacramento, CA"
+    },
+    {
+      "item_id": "CA-salinas",
+      "item": "Salinas, CA"
+    },
+    {
+      "item_id": "CA-san-bernardino",
+      "item": "San Bernardino, CA"
+    },
+    {
+      "item_id": "CA-san-diego",
+      "item": "San Diego, CA"
+    },
+    {
+      "item_id": "CA-san-francisco",
+      "item": "San Francisco, CA"
+    },
+    {
+      "item_id": "CA-san-jose",
+      "item": "San Jose, CA"
+    },
+    {
+      "item_id": "CA-san-luis-obispo-atascadero-paso-robles",
+      "item": "San Luis Obispo-Atascadero-Paso Robles, CA"
+    },
+    {
+      "item_id": "CA-san-rafael",
+      "item": "San Rafael, CA"
+    },
+    {
+      "item_id": "CA-santa-barbara-santa-maria-lompoc",
+      "item": "Santa Barbara-Santa Maria-Lompoc, CA"
+    },
+    {
+      "item_id": "CA-santa-cruz-watsonville",
+      "item": "Santa Cruz-Watsonville, CA"
+    },
+    {
+      "item_id": "CA-santa-rosa",
+      "item": "Santa Rosa, CA"
+    },
+    {
+      "item_id": "CA-stockton-lodi",
+      "item": "Stockton-Lodi, CA"
+    },
+    {
+      "item_id": "CA-vallejo-fairfield",
+      "item": "Vallejo-Fairfield, CA"
+    },
+    {
+      "item_id": "CA-ventura",
+      "item": "Ventura, CA"
+    },
+    {
+      "item_id": "CA-visalia-tulare-porterville",
+      "item": "Visalia-Tulare-Porterville, CA"
+    },
+    {
+      "item_id": "CA-yolo",
+      "item": "Yolo, CA"
+    },
+    {
+      "item_id": "CA-yuba-city",
+      "item": "Yuba City, CA"
+    },
+    {
+      "item_id": "CO",
+      "item": "Colorado"
+    },
+    {
+      "item_id": "CO-boulder-longmont",
+      "item": "Boulder-Longmont, CO"
+    },
+    {
+      "item_id": "CO-colorado-springs",
+      "item": "Colorado Springs, CO"
+    },
+    {
+      "item_id": "CO-denver",
+      "item": "Denver, CO"
+    },
+    {
+      "item_id": "CO-durango",
+      "item": "Durango, CO"
+    },
+    {
+      "item_id": "CO-fort-collins-loveland",
+      "item": "Fort Collins-Loveland, CO"
+    },
+    {
+      "item_id": "CO-glenwood-springs",
+      "item": "Glenwood Springs, CO"
+    },
+    {
+      "item_id": "CO-grand-junction-co-only",
+      "item": "Grand Junction (CO only), CO"
+    },
+    {
+      "item_id": "CO-greeley",
+      "item": "Greeley, CO"
+    },
+    {
+      "item_id": "CO-pueblo",
+      "item": "Pueblo, CO"
+    },
+    {
+      "item_id": "CO-vail",
+      "item": "Vail, CO"
+    },
+    {
+      "item_id": "CT",
+      "item": "Connecticut"
+    },
+    {
+      "item_id": "CT-bridgeport",
+      "item": "Bridgeport, CT"
+    },
+    {
+      "item_id": "CT-hartford",
+      "item": "Hartford, CT"
+    },
+    {
+      "item_id": "CT-lower-fairfield-county",
+      "item": "Lower Fairfield County, CT"
+    },
+    {
+      "item_id": "CT-new-haven-meriden",
+      "item": "New Haven-Meriden, CT"
+    },
+    {
+      "item_id": "CT-new-london-norwich-ct-only",
+      "item": "New London-Norwich (CT only), CT"
+    },
+    {
+      "item_id": "CT-windham",
+      "item": "Windham, CT"
+    },
+    {
+      "item_id": "DC",
+      "item": "District of Columbia"
+    },
+    {
+      "item_id": "DC-washington-dc-only",
+      "item": "Washington (DC only), DC"
+    },
+    {
+      "item_id": "DC-washington-entire-metro-average",
+      "item": "Washington (Entire Metro Average), DC"
+    },
+    {
+      "item_id": "DE",
+      "item": "Delaware"
+    },
+    {
+      "item_id": "DE-dover",
+      "item": "Dover, DE"
+    },
+    {
+      "item_id": "DE-milford-seaford",
+      "item": "Milford-Seaford, DE"
+    },
+    {
+      "item_id": "DE-wilmington-newark-de-only",
+      "item": "Wilmington-Newark (DE only), DE"
+    },
+    {
+      "item_id": "FL",
+      "item": "Florida"
+    },
+    {
+      "item_id": "FL-bradenton-sarasota-venice",
+      "item": "Bradenton-Sarasota-Venice, FL"
+    },
+    {
+      "item_id": "FL-crestview-fort-walton-beach",
+      "item": "Crestview-Fort Walton Beach, FL"
+    },
+    {
+      "item_id": "FL-daytona-beach",
+      "item": "Daytona Beach, FL"
+    },
+    {
+      "item_id": "FL-fort-lauderdale",
+      "item": "Fort Lauderdale, FL"
+    },
+    {
+      "item_id": "FL-fort-myers-cape-coral",
+      "item": "Fort Myers-Cape Coral, FL"
+    },
+    {
+      "item_id": "FL-gainesville",
+      "item": "Gainesville, FL"
+    },
+    {
+      "item_id": "FL-homosassa-springs",
+      "item": "Homosassa Springs, FL"
+    },
+    {
+      "item_id": "FL-jacksonville",
+      "item": "Jacksonville, FL"
+    },
+    {
+      "item_id": "FL-lakeland-winter-haven",
+      "item": "Lakeland-Winter Haven, FL"
+    },
+    {
+      "item_id": "FL-melbourne-titusville",
+      "item": "Melbourne-Titusville, FL"
+    },
+    {
+      "item_id": "FL-miami",
+      "item": "Miami, FL"
+    },
+    {
+      "item_id": "FL-naples",
+      "item": "Naples, FL"
+    },
+    {
+      "item_id": "FL-ocala",
+      "item": "Ocala, FL"
+    },
+    {
+      "item_id": "FL-orlando",
+      "item": "Orlando, FL"
+    },
+    {
+      "item_id": "FL-panama-city",
+      "item": "Panama City, FL"
+    },
+    {
+      "item_id": "FL-pensacola",
+      "item": "Pensacola, FL"
+    },
+    {
+      "item_id": "FL-port-st-lucie",
+      "item": "Port St. Lucie, FL"
+    },
+    {
+      "item_id": "FL-punta-gorda",
+      "item": "Punta Gorda, FL"
+    },
+    {
+      "item_id": "FL-sebastian-vero-beach",
+      "item": "Sebastian-Vero Beach, FL"
+    },
+    {
+      "item_id": "FL-sebring",
+      "item": "Sebring, FL"
+    },
+    {
+      "item_id": "FL-tallahassee",
+      "item": "Tallahassee, FL"
+    },
+    {
+      "item_id": "FL-tampa-st-petersburg-clearwater",
+      "item": "Tampa-St. Petersburg-Clearwater, FL"
+    },
+    {
+      "item_id": "FL-the-villages",
+      "item": "The Villages, FL"
+    },
+    {
+      "item_id": "FL-west-palm-beach-boca-raton",
+      "item": "West Palm Beach-Boca Raton, FL"
+    },
+    {
+      "item_id": "GA",
+      "item": "Georgia"
+    },
+    {
+      "item_id": "GA-albany",
+      "item": "Albany, GA"
+    },
+    {
+      "item_id": "GA-athens",
+      "item": "Athens, GA"
+    },
+    {
+      "item_id": "GA-atlanta",
+      "item": "Atlanta, GA"
+    },
+    {
+      "item_id": "GA-augusta-aiken-ga-only",
+      "item": "Augusta-Aiken (GA only), GA"
+    },
+    {
+      "item_id": "GA-brunswick",
+      "item": "Brunswick, GA"
+    },
+    {
+      "item_id": "GA-catoosa-dade-walker",
+      "item": "Catoosa-Dade-Walker, GA"
+    },
+    {
+      "item_id": "GA-columbus-ga-only",
+      "item": "Columbus (GA only), GA"
+    },
+    {
+      "item_id": "GA-dalton",
+      "item": "Dalton, GA"
+    },
+    {
+      "item_id": "GA-gainesville",
+      "item": "Gainesville, GA"
+    },
+    {
+      "item_id": "GA-hinesville-fort-stewart",
+      "item": "Hinesville-Fort Stewart, GA"
+    },
+    {
+      "item_id": "GA-macon",
+      "item": "Macon, GA"
+    },
+    {
+      "item_id": "GA-rome",
+      "item": "Rome, GA"
+    },
+    {
+      "item_id": "GA-savannah",
+      "item": "Savannah, GA"
+    },
+    {
+      "item_id": "GA-valdosta",
+      "item": "Valdosta, GA"
+    },
+    {
+      "item_id": "GA-warner-robins",
+      "item": "Warner Robins, GA"
+    },
+    {
+      "item_id": "HI",
+      "item": "Hawaii"
+    },
+    {
+      "item_id": "HI-hilo",
+      "item": "Hilo, HI"
+    },
+    {
+      "item_id": "HI-honolulu",
+      "item": "Honolulu, HI"
+    },
+    {
+      "item_id": "HI-kahului",
+      "item": "Kahului, HI"
+    },
+    {
+      "item_id": "HI-lihue-kauai",
+      "item": "Lihue (Kauai), HI"
+    },
+    {
+      "item_id": "HI-wailuku",
+      "item": "Wailuku, HI"
+    },
+    {
+      "item_id": "IA",
+      "item": "Iowa"
+    },
+    {
+      "item_id": "IA-ames",
+      "item": "Ames, IA"
+    },
+    {
+      "item_id": "IA-cedar-rapids",
+      "item": "Cedar Rapids, IA"
+    },
+    {
+      "item_id": "IA-council-bluffs",
+      "item": "Council Bluffs, IA"
+    },
+    {
+      "item_id": "IA-davenport-moline-rock-island-ia-only",
+      "item": "Davenport-Moline-Rock Island (IA only), IA"
+    },
+    {
+      "item_id": "IA-des-moines",
+      "item": "Des Moines, IA"
+    },
+    {
+      "item_id": "IA-dubuque",
+      "item": "Dubuque, IA"
+    },
+    {
+      "item_id": "IA-iowa-city",
+      "item": "Iowa City, IA"
+    },
+    {
+      "item_id": "IA-sioux-city-ia-only",
+      "item": "Sioux City (IA only), IA"
+    },
+    {
+      "item_id": "IA-waterloo-cedar-falls",
+      "item": "Waterloo-Cedar Falls, IA"
+    },
+    {
+      "item_id": "ID",
+      "item": "Idaho"
+    },
+    {
+      "item_id": "ID-boise-city",
+      "item": "Boise City, ID"
+    },
+    {
+      "item_id": "ID-coeur-d-alene",
+      "item": "Coeur D'Alene, ID"
+    },
+    {
+      "item_id": "ID-franklin",
+      "item": "Franklin, ID"
+    },
+    {
+      "item_id": "ID-idaho-falls",
+      "item": "Idaho Falls, ID"
+    },
+    {
+      "item_id": "ID-lewiston",
+      "item": "Lewiston, ID"
+    },
+    {
+      "item_id": "ID-pocatello",
+      "item": "Pocatello, ID"
+    },
+    {
+      "item_id": "ID-twin-falls",
+      "item": "Twin Falls, ID"
+    },
+    {
+      "item_id": "IL",
+      "item": "Illinois"
+    },
+    {
+      "item_id": "IL-alexander-county",
+      "item": "Alexander County, IL"
+    },
+    {
+      "item_id": "IL-bloomington-normal",
+      "item": "Bloomington-Normal, IL"
+    },
+    {
+      "item_id": "IL-carbondale-marion",
+      "item": "Carbondale-Marion, IL"
+    },
+    {
+      "item_id": "IL-champaign-urbana",
+      "item": "Champaign-Urbana, IL"
+    },
+    {
+      "item_id": "IL-chicago-metro",
+      "item": "Chicago Metro, IL"
+    },
+    {
+      "item_id": "IL-city-of-chicago",
+      "item": "City of Chicago, IL"
+    },
+    {
+      "item_id": "IL-danville",
+      "item": "Danville, IL"
+    },
+    {
+      "item_id": "IL-davenport-moline-rock-island-il-only",
+      "item": "Davenport-Moline-Rock Island (IL only), IL"
+    },
+    {
+      "item_id": "IL-decatur",
+      "item": "Decatur, IL"
+    },
+    {
+      "item_id": "IL-east-saint-louis",
+      "item": "East Saint Louis, IL"
+    },
+    {
+      "item_id": "IL-elgin",
+      "item": "Elgin, IL"
+    },
+    {
+      "item_id": "IL-kankakee-bradley",
+      "item": "Kankakee-Bradley, IL"
+    },
+    {
+      "item_id": "IL-lake-county",
+      "item": "Lake County, IL"
+    },
+    {
+      "item_id": "IL-peoria-pekin",
+      "item": "Peoria-Pekin, IL"
+    },
+    {
+      "item_id": "IL-quincy",
+      "item": "Quincy, IL"
+    },
+    {
+      "item_id": "IL-rockford",
+      "item": "Rockford, IL"
+    },
+    {
+      "item_id": "IL-springfield",
+      "item": "Springfield, IL"
+    },
+    {
+      "item_id": "IN",
+      "item": "Indiana"
+    },
+    {
+      "item_id": "IN-bloomington",
+      "item": "Bloomington, IN"
+    },
+    {
+      "item_id": "IN-clarksville",
+      "item": "Clarksville, IN"
+    },
+    {
+      "item_id": "IN-columbus",
+      "item": "Columbus, IN"
+    },
+    {
+      "item_id": "IN-dearborn-franklin-ohio-union",
+      "item": "Dearborn-Franklin-Ohio-Union, IN"
+    },
+    {
+      "item_id": "IN-elkhart",
+      "item": "Elkhart, IN"
+    },
+    {
+      "item_id": "IN-evansville",
+      "item": "Evansville, IN"
+    },
+    {
+      "item_id": "IN-fort-wayne",
+      "item": "Fort Wayne, IN"
+    },
+    {
+      "item_id": "IN-gary",
+      "item": "Gary, IN"
+    },
+    {
+      "item_id": "IN-indianapolis",
+      "item": "Indianapolis, IN"
+    },
+    {
+      "item_id": "IN-kokomo",
+      "item": "Kokomo, IN"
+    },
+    {
+      "item_id": "IN-lafayette",
+      "item": "Lafayette, IN"
+    },
+    {
+      "item_id": "IN-michigan-city-la-porte",
+      "item": "Michigan City-La Porte, IN"
+    },
+    {
+      "item_id": "IN-muncie",
+      "item": "Muncie, IN"
+    },
+    {
+      "item_id": "IN-south-bend",
+      "item": "South Bend, IN"
+    },
+    {
+      "item_id": "IN-terre-haute",
+      "item": "Terre Haute, IN"
+    },
+    {
+      "item_id": "KS",
+      "item": "Kansas"
+    },
+    {
+      "item_id": "KS-kansas-city-ks-only",
+      "item": "Kansas City (KS only), KS"
+    },
+    {
+      "item_id": "KS-lawrence",
+      "item": "Lawrence, KS"
+    },
+    {
+      "item_id": "KS-manhattan",
+      "item": "Manhattan, KS"
+    },
+    {
+      "item_id": "KS-topeka",
+      "item": "Topeka, KS"
+    },
+    {
+      "item_id": "KS-wichita",
+      "item": "Wichita, KS"
+    },
+    {
+      "item_id": "KY",
+      "item": "Kentucky"
+    },
+    {
+      "item_id": "KY-bowling-green",
+      "item": "Bowling Green, KY"
+    },
+    {
+      "item_id": "KY-covington",
+      "item": "Covington, KY"
+    },
+    {
+      "item_id": "KY-elizabethtown-fort-knox",
+      "item": "Elizabethtown-Fort Knox, KY"
+    },
+    {
+      "item_id": "KY-henderson",
+      "item": "Henderson, KY"
+    },
+    {
+      "item_id": "KY-hopkinsville",
+      "item": "Hopkinsville, KY"
+    },
+    {
+      "item_id": "KY-huntington-ashland-ky-only",
+      "item": "Huntington-Ashland (KY only), KY"
+    },
+    {
+      "item_id": "KY-lexington",
+      "item": "Lexington, KY"
+    },
+    {
+      "item_id": "KY-louisville-ky-only",
+      "item": "Louisville (KY only), KY"
+    },
+    {
+      "item_id": "KY-owensboro",
+      "item": "Owensboro, KY"
+    },
+    {
+      "item_id": "LA",
+      "item": "Louisiana"
+    },
+    {
+      "item_id": "LA-alexandria",
+      "item": "Alexandria, LA"
+    },
+    {
+      "item_id": "LA-baton-rouge",
+      "item": "Baton Rouge, LA"
+    },
+    {
+      "item_id": "LA-hammond",
+      "item": "Hammond, LA"
+    },
+    {
+      "item_id": "LA-houma-thibodaux",
+      "item": "Houma-Thibodaux, LA"
+    },
+    {
+      "item_id": "LA-lafayette",
+      "item": "Lafayette, LA"
+    },
+    {
+      "item_id": "LA-lake-charles",
+      "item": "Lake Charles, LA"
+    },
+    {
+      "item_id": "LA-monroe",
+      "item": "Monroe, LA"
+    },
+    {
+      "item_id": "LA-new-orleans",
+      "item": "New Orleans, LA"
+    },
+    {
+      "item_id": "LA-shreveport-bossier-city",
+      "item": "Shreveport-Bossier City, LA"
+    },
+    {
+      "item_id": "MA",
+      "item": "Massachusetts"
+    },
+    {
+      "item_id": "MA-barnstable-yarmouth",
+      "item": "Barnstable-Yarmouth, MA"
+    },
+    {
+      "item_id": "MA-boston-ma-only",
+      "item": "Boston (MA only), MA"
+    },
+    {
+      "item_id": "MA-cambridge-newton-framingham",
+      "item": "Cambridge-Newton-Framingham, MA"
+    },
+    {
+      "item_id": "MA-pittsfield",
+      "item": "Pittsfield, MA"
+    },
+    {
+      "item_id": "MA-seekonk",
+      "item": "Seekonk, MA"
+    },
+    {
+      "item_id": "MA-springfield",
+      "item": "Springfield, MA"
+    },
+    {
+      "item_id": "MA-worcester",
+      "item": "Worcester, MA"
+    },
+    {
+      "item_id": "MD",
+      "item": "Maryland"
+    },
+    {
+      "item_id": "MD-annapolis",
+      "item": "Annapolis, MD"
+    },
+    {
+      "item_id": "MD-baltimore",
+      "item": "Baltimore, MD"
+    },
+    {
+      "item_id": "MD-bowie-st-charles",
+      "item": "Bowie-St. Charles, MD"
+    },
+    {
+      "item_id": "MD-cumberland-md-only",
+      "item": "Cumberland (MD Only), MD"
+    },
+    {
+      "item_id": "MD-frederick",
+      "item": "Frederick, MD"
+    },
+    {
+      "item_id": "MD-hagerstown",
+      "item": "Hagerstown, MD"
+    },
+    {
+      "item_id": "MD-salisbury",
+      "item": "Salisbury, MD"
+    },
+    {
+      "item_id": "MD-washington-md-only",
+      "item": "Washington (MD only), MD"
+    },
+    {
+      "item_id": "ME",
+      "item": "Maine"
+    },
+    {
+      "item_id": "ME-bangor",
+      "item": "Bangor, ME"
+    },
+    {
+      "item_id": "ME-lewiston-auburn",
+      "item": "Lewiston-Auburn, ME"
+    },
+    {
+      "item_id": "ME-portland",
+      "item": "Portland, ME"
+    },
+    {
+      "item_id": "MI",
+      "item": "Michigan"
+    },
+    {
+      "item_id": "MI-ann-arbor",
+      "item": "Ann Arbor, MI"
+    },
+    {
+      "item_id": "MI-benton-harbor",
+      "item": "Benton Harbor, MI"
+    },
+    {
+      "item_id": "MI-flint",
+      "item": "Flint, MI"
+    },
+    {
+      "item_id": "MI-grand-rapids-muskegon-holland",
+      "item": "Grand Rapids-Muskegon-Holland, MI"
+    },
+    {
+      "item_id": "MI-jackson",
+      "item": "Jackson, MI"
+    },
+    {
+      "item_id": "MI-lansing-east-lansing",
+      "item": "Lansing-East Lansing, MI"
+    },
+    {
+      "item_id": "MI-marquette",
+      "item": "Marquette, MI"
+    },
+    {
+      "item_id": "MI-metro-detroit",
+      "item": "Metro Detroit, MI"
+    },
+    {
+      "item_id": "MI-saginaw-bay-city-midland",
+      "item": "Saginaw-Bay City-Midland, MI"
+    },
+    {
+      "item_id": "MI-traverse-city",
+      "item": "Traverse City, MI"
+    },
+    {
+      "item_id": "MN",
+      "item": "Minnesota"
+    },
+    {
+      "item_id": "MN-duluth-superior-mn-only",
+      "item": "Duluth-Superior (MN only), MN"
+    },
+    {
+      "item_id": "MN-houston-county",
+      "item": "Houston County, MN"
+    },
+    {
+      "item_id": "MN-mankato",
+      "item": "Mankato, MN"
+    },
+    {
+      "item_id": "MN-minneapolis-st-paul-mn-only",
+      "item": "Minneapolis-St. Paul (MN only), MN"
+    },
+    {
+      "item_id": "MN-moorhead",
+      "item": "Moorhead, MN"
+    },
+    {
+      "item_id": "MN-polk-county",
+      "item": "Polk County, MN"
+    },
+    {
+      "item_id": "MN-rochester",
+      "item": "Rochester, MN"
+    },
+    {
+      "item_id": "MN-st-cloud",
+      "item": "St. Cloud, MN"
+    },
+    {
+      "item_id": "MO",
+      "item": "Missouri"
+    },
+    {
+      "item_id": "MO-cape-girardeau",
+      "item": "Cape Girardeau, MO"
+    },
+    {
+      "item_id": "MO-columbia",
+      "item": "Columbia, MO"
+    },
+    {
+      "item_id": "MO-jefferson-city",
+      "item": "Jefferson City, MO"
+    },
+    {
+      "item_id": "MO-joplin",
+      "item": "Joplin, MO"
+    },
+    {
+      "item_id": "MO-kansas-city-mo-only",
+      "item": "Kansas City (MO only), MO"
+    },
+    {
+      "item_id": "MO-springfield",
+      "item": "Springfield, MO"
+    },
+    {
+      "item_id": "MO-st-joseph",
+      "item": "St. Joseph, MO"
+    },
+    {
+      "item_id": "MO-st-louis-mo-only",
+      "item": "St. Louis (MO only), MO"
+    },
+    {
+      "item_id": "MS",
+      "item": "Mississippi"
+    },
+    {
+      "item_id": "MS-biloxi-gulfport-pascagoula",
+      "item": "Biloxi-Gulfport-Pascagoula, MS"
+    },
+    {
+      "item_id": "MS-hattiesburg",
+      "item": "Hattiesburg, MS"
+    },
+    {
+      "item_id": "MS-jackson",
+      "item": "Jackson, MS"
+    },
+    {
+      "item_id": "MS-south-haven-olive-branch",
+      "item": "South Haven - Olive Branch, MS"
+    },
+    {
+      "item_id": "MT",
+      "item": "Montana"
+    },
+    {
+      "item_id": "MT-billings",
+      "item": "Billings, MT"
+    },
+    {
+      "item_id": "MT-great-falls",
+      "item": "Great Falls, MT"
+    },
+    {
+      "item_id": "MT-missoula",
+      "item": "Missoula, MT"
+    },
+    {
+      "item_id": "NC",
+      "item": "North Carolina"
+    },
+    {
+      "item_id": "NC-asheville",
+      "item": "Asheville, NC"
+    },
+    {
+      "item_id": "NC-burlington",
+      "item": "Burlington, NC"
+    },
+    {
+      "item_id": "NC-charlotte-gastonia-rock-hill-nc-only",
+      "item": "Charlotte-Gastonia-Rock Hill (NC only), NC"
+    },
+    {
+      "item_id": "NC-durham-chapel-hill",
+      "item": "Durham-Chapel Hill, NC"
+    },
+    {
+      "item_id": "NC-fayetteville",
+      "item": "Fayetteville, NC"
+    },
+    {
+      "item_id": "NC-goldsboro",
+      "item": "Goldsboro, NC"
+    },
+    {
+      "item_id": "NC-greensboro",
+      "item": "Greensboro, NC"
+    },
+    {
+      "item_id": "NC-hickory-lenoir-morganton",
+      "item": "Hickory-Lenoir-Morganton, NC"
+    },
+    {
+      "item_id": "NC-jacksonville",
+      "item": "Jacksonville, NC"
+    },
+    {
+      "item_id": "NC-new-bern",
+      "item": "New Bern, NC"
+    },
+    {
+      "item_id": "NC-norfolk-virginia-beach-newport-news",
+      "item": "Norfolk-Virginia Beach-Newport News, NC"
+    },
+    {
+      "item_id": "NC-raleigh",
+      "item": "Raleigh, NC"
+    },
+    {
+      "item_id": "NC-rocky-mount",
+      "item": "Rocky Mount, NC"
+    },
+    {
+      "item_id": "NC-wilmington",
+      "item": "Wilmington, NC"
+    },
+    {
+      "item_id": "NC-winston-salem",
+      "item": "Winston-Salem, NC"
+    },
+    {
+      "item_id": "ND",
+      "item": "North Dakota"
+    },
+    {
+      "item_id": "ND-bismarck",
+      "item": "Bismarck, ND"
+    },
+    {
+      "item_id": "ND-fargo-moorhead-nd-only",
+      "item": "Fargo-Moorhead (ND only), ND"
+    },
+    {
+      "item_id": "ND-grand-forks-nd-only",
+      "item": "Grand Forks (ND only), ND"
+    },
+    {
+      "item_id": "ND-minot",
+      "item": "Minot, ND"
+    },
+    {
+      "item_id": "NE",
+      "item": "Nebraska"
+    },
+    {
+      "item_id": "NE-columbus",
+      "item": "Columbus, NE"
+    },
+    {
+      "item_id": "NE-grand-island",
+      "item": "Grand Island, NE"
+    },
+    {
+      "item_id": "NE-kearney",
+      "item": "Kearney, NE"
+    },
+    {
+      "item_id": "NE-lincoln",
+      "item": "Lincoln, NE"
+    },
+    {
+      "item_id": "NE-norfolk",
+      "item": "Norfolk, NE"
+    },
+    {
+      "item_id": "NE-north-platte",
+      "item": "North Platte, NE"
+    },
+    {
+      "item_id": "NE-omaha-ne-only",
+      "item": "Omaha (NE only), NE"
+    },
+    {
+      "item_id": "NH",
+      "item": "New Hampshire"
+    },
+    {
+      "item_id": "NH-manchester",
+      "item": "Manchester, NH"
+    },
+    {
+      "item_id": "NH-portsmouth-rochester-nh-only",
+      "item": "Portsmouth-Rochester (NH only), NH"
+    },
+    {
+      "item_id": "NJ",
+      "item": "New Jersey"
+    },
+    {
+      "item_id": "NJ-atlantic-city",
+      "item": "Atlantic City, NJ"
+    },
+    {
+      "item_id": "NJ-bergen-passaic",
+      "item": "Bergen-Passaic, NJ"
+    },
+    {
+      "item_id": "NJ-cape-may",
+      "item": "Cape May, NJ"
+    },
+    {
+      "item_id": "NJ-middlesex-somerset-hunterdon",
+      "item": "Middlesex-Somerset-Hunterdon, NJ"
+    },
+    {
+      "item_id": "NJ-monmouth-ocean",
+      "item": "Monmouth-Ocean, NJ"
+    },
+    {
+      "item_id": "NJ-newark",
+      "item": "Newark, NJ"
+    },
+    {
+      "item_id": "NJ-parsippany-troy-hills",
+      "item": "Parsippany-Troy Hills, NJ"
+    },
+    {
+      "item_id": "NJ-philadelphia-nj-only",
+      "item": "Philadelphia (NJ Only), NJ"
+    },
+    {
+      "item_id": "NJ-trenton",
+      "item": "Trenton, NJ"
+    },
+    {
+      "item_id": "NJ-vineland",
+      "item": "Vineland, NJ"
+    },
+    {
+      "item_id": "NJ-warren-county",
+      "item": "Warren County, NJ"
+    },
+    {
+      "item_id": "NM",
+      "item": "New Mexico"
+    },
+    {
+      "item_id": "NM-albuquerque",
+      "item": "Albuquerque, NM"
+    },
+    {
+      "item_id": "NM-farmington",
+      "item": "Farmington, NM"
+    },
+    {
+      "item_id": "NM-las-cruces",
+      "item": "Las Cruces, NM"
+    },
+    {
+      "item_id": "NM-santa-fe",
+      "item": "Santa Fe, NM"
+    },
+    {
+      "item_id": "NV",
+      "item": "Nevada"
+    },
+    {
+      "item_id": "NV-las-vegas-nv-only",
+      "item": "Las Vegas (NV only), NV"
+    },
+    {
+      "item_id": "NV-reno",
+      "item": "Reno, NV"
+    },
+    {
+      "item_id": "NY",
+      "item": "New York"
+    },
+    {
+      "item_id": "NY-albany-schenectady-troy",
+      "item": "Albany-Schenectady-Troy, NY"
+    },
+    {
+      "item_id": "NY-batavia",
+      "item": "Batavia, NY"
+    },
+    {
+      "item_id": "NY-binghamton",
+      "item": "Binghamton, NY"
+    },
+    {
+      "item_id": "NY-buffalo-niagara-falls",
+      "item": "Buffalo-Niagara Falls, NY"
+    },
+    {
+      "item_id": "NY-dutchess-putnam-county",
+      "item": "Dutchess-Putnam County, NY"
+    },
+    {
+      "item_id": "NY-elmira",
+      "item": "Elmira, NY"
+    },
+    {
+      "item_id": "NY-glens-falls",
+      "item": "Glens Falls, NY"
+    },
+    {
+      "item_id": "NY-ithaca",
+      "item": "Ithaca, NY"
+    },
+    {
+      "item_id": "NY-kingston",
+      "item": "Kingston, NY"
+    },
+    {
+      "item_id": "NY-nassau-suffolk",
+      "item": "Nassau-Suffolk, NY"
+    },
+    {
+      "item_id": "NY-new-york",
+      "item": "New York, NY"
+    },
+    {
+      "item_id": "NY-rochester",
+      "item": "Rochester, NY"
+    },
+    {
+      "item_id": "NY-syracuse",
+      "item": "Syracuse, NY"
+    },
+    {
+      "item_id": "NY-utica-rome",
+      "item": "Utica-Rome, NY"
+    },
+    {
+      "item_id": "NY-watertown-fort-drum",
+      "item": "Watertown-Fort Drum, NY"
+    },
+    {
+      "item_id": "NY-white-plains",
+      "item": "White Plains, NY"
+    },
+    {
+      "item_id": "OH",
+      "item": "Ohio"
+    },
+    {
+      "item_id": "OH-akron",
+      "item": "Akron, OH"
+    },
+    {
+      "item_id": "OH-belmont-county",
+      "item": "Belmont County, OH"
+    },
+    {
+      "item_id": "OH-canton-massillon",
+      "item": "Canton-Massillon, OH"
+    },
+    {
+      "item_id": "OH-cincinnati-oh-only",
+      "item": "Cincinnati (OH only), OH"
+    },
+    {
+      "item_id": "OH-cleveland-lorain-elyria",
+      "item": "Cleveland-Lorain-Elyria, OH"
+    },
+    {
+      "item_id": "OH-columbus",
+      "item": "Columbus, OH"
+    },
+    {
+      "item_id": "OH-dayton",
+      "item": "Dayton, OH"
+    },
+    {
+      "item_id": "OH-lawerence-county",
+      "item": "Lawerence County, OH"
+    },
+    {
+      "item_id": "OH-lima",
+      "item": "Lima, OH"
+    },
+    {
+      "item_id": "OH-mansfield",
+      "item": "Mansfield, OH"
+    },
+    {
+      "item_id": "OH-springfield",
+      "item": "Springfield, OH"
+    },
+    {
+      "item_id": "OH-steubenville-weirton-oh-only",
+      "item": "Steubenville-Weirton (OH only), OH"
+    },
+    {
+      "item_id": "OH-toledo",
+      "item": "Toledo, OH"
+    },
+    {
+      "item_id": "OH-youngstown-warren",
+      "item": "Youngstown-Warren, OH"
+    },
+    {
+      "item_id": "OK",
+      "item": "Oklahoma"
+    },
+    {
+      "item_id": "OK-lawton",
+      "item": "Lawton, OK"
+    },
+    {
+      "item_id": "OK-le-flore-sequoyah",
+      "item": "Le Flore-Sequoyah, OK"
+    },
+    {
+      "item_id": "OK-oklahoma-city",
+      "item": "Oklahoma City, OK"
+    },
+    {
+      "item_id": "OK-tulsa",
+      "item": "Tulsa, OK"
+    },
+    {
+      "item_id": "OR",
+      "item": "Oregon"
+    },
+    {
+      "item_id": "OR-albany",
+      "item": "Albany, OR"
+    },
+    {
+      "item_id": "OR-bend",
+      "item": "Bend, OR"
+    },
+    {
+      "item_id": "OR-corvallis",
+      "item": "Corvallis, OR"
+    },
+    {
+      "item_id": "OR-eugene-springfield",
+      "item": "Eugene-Springfield, OR"
+    },
+    {
+      "item_id": "OR-grants-pass",
+      "item": "Grants Pass, OR"
+    },
+    {
+      "item_id": "OR-medford-ashland",
+      "item": "Medford-Ashland, OR"
+    },
+    {
+      "item_id": "OR-pendleton",
+      "item": "Pendleton, OR"
+    },
+    {
+      "item_id": "OR-portland-vancouver-or-only",
+      "item": "Portland-Vancouver (OR only), OR"
+    },
+    {
+      "item_id": "OR-salem",
+      "item": "Salem, OR"
+    },
+    {
+      "item_id": "PA",
+      "item": "Pennsylvania"
+    },
+    {
+      "item_id": "PA-allentown-bethlehem-easton",
+      "item": "Allentown-Bethlehem-Easton, PA"
+    },
+    {
+      "item_id": "PA-altoona",
+      "item": "Altoona, PA"
+    },
+    {
+      "item_id": "PA-bloomsburg-berwick",
+      "item": "Bloomsburg-Berwick, PA"
+    },
+    {
+      "item_id": "PA-chambersburg-waynesboro",
+      "item": "Chambersburg-Waynesboro, PA"
+    },
+    {
+      "item_id": "PA-east-stroudsburg",
+      "item": "East Stroudsburg, PA"
+    },
+    {
+      "item_id": "PA-erie",
+      "item": "Erie, PA"
+    },
+    {
+      "item_id": "PA-gettysburg",
+      "item": "Gettysburg, PA"
+    },
+    {
+      "item_id": "PA-harrisburg",
+      "item": "Harrisburg, PA"
+    },
+    {
+      "item_id": "PA-johnstown",
+      "item": "Johnstown, PA"
+    },
+    {
+      "item_id": "PA-lancaster",
+      "item": "Lancaster, PA"
+    },
+    {
+      "item_id": "PA-lebanon",
+      "item": "Lebanon, PA"
+    },
+    {
+      "item_id": "PA-mercer-county",
+      "item": "Mercer County, PA"
+    },
+    {
+      "item_id": "PA-philadelphia-pa-only",
+      "item": "Philadelphia (PA only), PA"
+    },
+    {
+      "item_id": "PA-pittsburgh",
+      "item": "Pittsburgh, PA"
+    },
+    {
+      "item_id": "PA-reading",
+      "item": "Reading, PA"
+    },
+    {
+      "item_id": "PA-scranton-wilkes-barre-hazleton",
+      "item": "Scranton--Wilkes-Barre--Hazleton, PA"
+    },
+    {
+      "item_id": "PA-state-college",
+      "item": "State College, PA"
+    },
+    {
+      "item_id": "PA-williamsport",
+      "item": "Williamsport, PA"
+    },
+    {
+      "item_id": "PA-york",
+      "item": "York, PA"
+    },
+    {
+      "item_id": "RI",
+      "item": "Rhode Island"
+    },
+    {
+      "item_id": "RI-providence-fall-river-warwick-ri-only",
+      "item": "Providence-Fall River-Warwick (RI only), RI"
+    },
+    {
+      "item_id": "SC",
+      "item": "South Carolina"
+    },
+    {
+      "item_id": "SC-aiken-edgfield-county",
+      "item": "Aiken-Edgfield County, SC"
+    },
+    {
+      "item_id": "SC-charleston-north-charleston",
+      "item": "Charleston-North Charleston, SC"
+    },
+    {
+      "item_id": "SC-columbia",
+      "item": "Columbia, SC"
+    },
+    {
+      "item_id": "SC-florence",
+      "item": "Florence, SC"
+    },
+    {
+      "item_id": "SC-greenville",
+      "item": "Greenville, SC"
+    },
+    {
+      "item_id": "SC-hilton-head-bluffton",
+      "item": "Hilton Head-Bluffton, SC"
+    },
+    {
+      "item_id": "SC-myrtle-beach",
+      "item": "Myrtle Beach, SC"
+    },
+    {
+      "item_id": "SC-rock-hill",
+      "item": "Rock Hill, SC"
+    },
+    {
+      "item_id": "SC-spartanburg",
+      "item": "Spartanburg, SC"
+    },
+    {
+      "item_id": "SC-sumter",
+      "item": "Sumter, SC"
+    },
+    {
+      "item_id": "SD",
+      "item": "South Dakota"
+    },
+    {
+      "item_id": "SD-north-sioux-city",
+      "item": "North Sioux City, SD"
+    },
+    {
+      "item_id": "SD-rapid-city",
+      "item": "Rapid City, SD"
+    },
+    {
+      "item_id": "SD-sioux-falls",
+      "item": "Sioux Falls, SD"
+    },
+    {
+      "item_id": "TN",
+      "item": "Tennessee"
+    },
+    {
+      "item_id": "TN-chattanooga-tn-only",
+      "item": "Chattanooga (TN only), TN"
+    },
+    {
+      "item_id": "TN-clarksville-hopkinsville-tn-only",
+      "item": "Clarksville-Hopkinsville (TN only), TN"
+    },
+    {
+      "item_id": "TN-cleveland",
+      "item": "Cleveland, TN"
+    },
+    {
+      "item_id": "TN-jackson",
+      "item": "Jackson, TN"
+    },
+    {
+      "item_id": "TN-johnson-city",
+      "item": "Johnson City, TN"
+    },
+    {
+      "item_id": "TN-kingsport-bristol",
+      "item": "Kingsport-Bristol, TN"
+    },
+    {
+      "item_id": "TN-knoxville",
+      "item": "Knoxville, TN"
+    },
+    {
+      "item_id": "TN-memphis-tn-only",
+      "item": "Memphis (TN only), TN"
+    },
+    {
+      "item_id": "TN-morristown",
+      "item": "Morristown, TN"
+    },
+    {
+      "item_id": "TN-nashville",
+      "item": "Nashville, TN"
+    },
+    {
+      "item_id": "TX",
+      "item": "Texas"
+    },
+    {
+      "item_id": "TX-abilene",
+      "item": "Abilene, TX"
+    },
+    {
+      "item_id": "TX-amarillo",
+      "item": "Amarillo, TX"
+    },
+    {
+      "item_id": "TX-austin-san-marcos",
+      "item": "Austin-San Marcos, TX"
+    },
+    {
+      "item_id": "TX-beaumont-port-arthur",
+      "item": "Beaumont-Port Arthur, TX"
+    },
+    {
+      "item_id": "TX-brownsville-harlingen",
+      "item": "Brownsville-Harlingen, TX"
+    },
+    {
+      "item_id": "TX-college-station-bryan",
+      "item": "College Station-Bryan, TX"
+    },
+    {
+      "item_id": "TX-corpus-christi",
+      "item": "Corpus Christi, TX"
+    },
+    {
+      "item_id": "TX-dallas",
+      "item": "Dallas, TX"
+    },
+    {
+      "item_id": "TX-el-paso",
+      "item": "El Paso, TX"
+    },
+    {
+      "item_id": "TX-fort-worth-arlington",
+      "item": "Fort Worth-Arlington, TX"
+    },
+    {
+      "item_id": "TX-galveston-texas-city",
+      "item": "Galveston-Texas City, TX"
+    },
+    {
+      "item_id": "TX-houston",
+      "item": "Houston, TX"
+    },
+    {
+      "item_id": "TX-killeen-temple-fort-hood",
+      "item": "Killeen-Temple-Fort Hood, TX"
+    },
+    {
+      "item_id": "TX-laredo",
+      "item": "Laredo, TX"
+    },
+    {
+      "item_id": "TX-longview",
+      "item": "Longview, TX"
+    },
+    {
+      "item_id": "TX-lubbock",
+      "item": "Lubbock, TX"
+    },
+    {
+      "item_id": "TX-mcallen-edinburg-mission",
+      "item": "McAllen-Edinburg-Mission, TX"
+    },
+    {
+      "item_id": "TX-midland",
+      "item": "Midland, TX"
+    },
+    {
+      "item_id": "TX-odessa",
+      "item": "Odessa, TX"
+    },
+    {
+      "item_id": "TX-san-angelo",
+      "item": "San Angelo, TX"
+    },
+    {
+      "item_id": "TX-san-antonio",
+      "item": "San Antonio, TX"
+    },
+    {
+      "item_id": "TX-sherman-denison",
+      "item": "Sherman-Denison, TX"
+    },
+    {
+      "item_id": "TX-texarkana-tx-only",
+      "item": "Texarkana (TX only), TX"
+    },
+    {
+      "item_id": "TX-tyler",
+      "item": "Tyler, TX"
+    },
+    {
+      "item_id": "TX-victoria",
+      "item": "Victoria, TX"
+    },
+    {
+      "item_id": "TX-waco",
+      "item": "Waco, TX"
+    },
+    {
+      "item_id": "TX-wichita-falls",
+      "item": "Wichita Falls, TX"
+    },
+    {
+      "item_id": "US",
+      "item": "United States (national average)"
+    },
+    {
+      "item_id": "UT",
+      "item": "Utah"
+    },
+    {
+      "item_id": "UT-logan",
+      "item": "Logan, UT"
+    },
+    {
+      "item_id": "UT-ogden",
+      "item": "Ogden, UT"
+    },
+    {
+      "item_id": "UT-provo-orem",
+      "item": "Provo-Orem, UT"
+    },
+    {
+      "item_id": "UT-salt-lake-city",
+      "item": "Salt Lake City, UT"
+    },
+    {
+      "item_id": "UT-st-george",
+      "item": "St. George, UT"
+    },
+    {
+      "item_id": "VA",
+      "item": "Virginia"
+    },
+    {
+      "item_id": "VA-blacksburg-christiansburg-radford",
+      "item": "Blacksburg-Christiansburg-Radford, VA"
+    },
+    {
+      "item_id": "VA-bristol-scott-washington",
+      "item": "Bristol-Scott-Washington, VA"
+    },
+    {
+      "item_id": "VA-charlottesville",
+      "item": "Charlottesville, VA"
+    },
+    {
+      "item_id": "VA-fredericksburg",
+      "item": "Fredericksburg, VA"
+    },
+    {
+      "item_id": "VA-harrisonburg",
+      "item": "Harrisonburg, VA"
+    },
+    {
+      "item_id": "VA-lynchburg",
+      "item": "Lynchburg, VA"
+    },
+    {
+      "item_id": "VA-norfolk-virginia-beach-newport-news",
+      "item": "Norfolk-Virginia Beach-Newport News, VA"
+    },
+    {
+      "item_id": "VA-richmond-petersburg",
+      "item": "Richmond-Petersburg, VA"
+    },
+    {
+      "item_id": "VA-roanoke",
+      "item": "Roanoke, VA"
+    },
+    {
+      "item_id": "VA-staunton-waynesboro",
+      "item": "Staunton-Waynesboro, VA"
+    },
+    {
+      "item_id": "VA-washington-dc-va-only",
+      "item": "Washington, DC, (VA Only), VA"
+    },
+    {
+      "item_id": "VA-winchester",
+      "item": "Winchester, VA"
+    },
+    {
+      "item_id": "VT",
+      "item": "Vermont"
+    },
+    {
+      "item_id": "VT-burlington",
+      "item": "Burlington, VT"
+    },
+    {
+      "item_id": "WA",
+      "item": "Washington"
+    },
+    {
+      "item_id": "WA-bellingham",
+      "item": "Bellingham, WA"
+    },
+    {
+      "item_id": "WA-bremerton",
+      "item": "Bremerton, WA"
+    },
+    {
+      "item_id": "WA-clarkson",
+      "item": "Clarkson, WA"
+    },
+    {
+      "item_id": "WA-longview",
+      "item": "Longview, WA"
+    },
+    {
+      "item_id": "WA-mount-vernon-anacortes",
+      "item": "Mount Vernon-Anacortes, WA"
+    },
+    {
+      "item_id": "WA-olympia",
+      "item": "Olympia, WA"
+    },
+    {
+      "item_id": "WA-richland-kennewick-pasco",
+      "item": "Richland-Kennewick-Pasco, WA"
+    },
+    {
+      "item_id": "WA-seattle-bellevue-everett",
+      "item": "Seattle-Bellevue-Everett, WA"
+    },
+    {
+      "item_id": "WA-spokane",
+      "item": "Spokane, WA"
+    },
+    {
+      "item_id": "WA-tacoma",
+      "item": "Tacoma, WA"
+    },
+    {
+      "item_id": "WA-vancouver",
+      "item": "Vancouver, WA"
+    },
+    {
+      "item_id": "WA-walla-walla",
+      "item": "Walla Walla, WA"
+    },
+    {
+      "item_id": "WA-wenatchee",
+      "item": "Wenatchee, WA"
+    },
+    {
+      "item_id": "WA-yakima",
+      "item": "Yakima, WA"
+    },
+    {
+      "item_id": "WI",
+      "item": "Wisconsin"
+    },
+    {
+      "item_id": "WI-appleton",
+      "item": "Appleton, WI"
+    },
+    {
+      "item_id": "WI-eau-claire",
+      "item": "Eau Claire, WI"
+    },
+    {
+      "item_id": "WI-fond-du-lac",
+      "item": "Fond du Lac, WI"
+    },
+    {
+      "item_id": "WI-green-bay",
+      "item": "Green Bay, WI"
+    },
+    {
+      "item_id": "WI-janesville-beloit",
+      "item": "Janesville-Beloit, WI"
+    },
+    {
+      "item_id": "WI-kenosha-county",
+      "item": "Kenosha County, WI"
+    },
+    {
+      "item_id": "WI-la-crosse-wi-only",
+      "item": "La Crosse (WI only), WI"
+    },
+    {
+      "item_id": "WI-madison",
+      "item": "Madison, WI"
+    },
+    {
+      "item_id": "WI-milwaukee-waukesha",
+      "item": "Milwaukee-Waukesha, WI"
+    },
+    {
+      "item_id": "WI-oshkosh",
+      "item": "Oshkosh, WI"
+    },
+    {
+      "item_id": "WI-pierce-st-croix-county",
+      "item": "Pierce -St. Croix County, WI"
+    },
+    {
+      "item_id": "WI-racine",
+      "item": "Racine, WI"
+    },
+    {
+      "item_id": "WI-sheboygan",
+      "item": "Sheboygan, WI"
+    },
+    {
+      "item_id": "WI-superior",
+      "item": "Superior, WI"
+    },
+    {
+      "item_id": "WI-wausau",
+      "item": "Wausau, WI"
+    },
+    {
+      "item_id": "WV",
+      "item": "West Virginia"
+    },
+    {
+      "item_id": "WV-beckley",
+      "item": "Beckley, WV"
+    },
+    {
+      "item_id": "WV-charleston",
+      "item": "Charleston, WV"
+    },
+    {
+      "item_id": "WV-hampshire-county",
+      "item": "Hampshire County, WV"
+    },
+    {
+      "item_id": "WV-huntington",
+      "item": "Huntington, WV"
+    },
+    {
+      "item_id": "WV-jefferson-county",
+      "item": "Jefferson County, WV"
+    },
+    {
+      "item_id": "WV-mineral-county",
+      "item": "Mineral County, WV"
+    },
+    {
+      "item_id": "WV-morgantown",
+      "item": "Morgantown, WV"
+    },
+    {
+      "item_id": "WV-parkersburg-marietta-wv-only",
+      "item": "Parkersburg-Marietta (WV only), WV"
+    },
+    {
+      "item_id": "WV-steubenville-weirton-wv-only",
+      "item": "Steubenville-Weirton (WV only), WV"
+    },
+    {
+      "item_id": "WV-washington-dc-wv-only",
+      "item": "Washington, DC (WV Only), WV"
+    },
+    {
+      "item_id": "WV-wheeling-wv-only",
+      "item": "Wheeling (WV only), WV"
+    },
+    {
+      "item_id": "WY",
+      "item": "Wyoming"
+    },
+    {
+      "item_id": "WY-casper",
+      "item": "Casper, WY"
+    },
+    {
+      "item_id": "WY-cheyenne",
+      "item": "Cheyenne, WY"
+    }
+  ],
   "sources": [
     {
       "name": "aaa_states",
-      "ok": true,
-      "count": 52
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_ak",
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_al",
-      "ok": true,
-      "count": 13
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_ar",
-      "ok": true,
-      "count": 8
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_az",
-      "ok": true,
-      "count": 14
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_ca",
-      "ok": true,
-      "count": 31
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_co",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_ct",
-      "ok": true,
-      "count": 6
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_dc",
-      "ok": true,
-      "count": 2
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_de",
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_fl",
-      "ok": true,
-      "count": 24
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_ga",
-      "ok": true,
-      "count": 15
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_hi",
-      "ok": true,
-      "count": 5
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_ia",
-      "ok": true,
-      "count": 9
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_id",
-      "ok": true,
-      "count": 7
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_il",
-      "ok": true,
-      "count": 17
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_in",
-      "ok": true,
-      "count": 15
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_ks",
-      "ok": true,
-      "count": 5
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_ky",
-      "ok": true,
-      "count": 9
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_la",
-      "ok": true,
-      "count": 9
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_ma",
-      "ok": true,
-      "count": 7
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_md",
-      "ok": true,
-      "count": 8
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_me",
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_mi",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_mn",
-      "ok": true,
-      "count": 8
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_mo",
-      "ok": true,
-      "count": 8
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_ms",
-      "ok": true,
-      "count": 4
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_mt",
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_nc",
-      "ok": true,
-      "count": 15
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_nd",
-      "ok": true,
-      "count": 4
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_ne",
-      "ok": true,
-      "count": 7
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_nh",
-      "ok": true,
-      "count": 2
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_nj",
-      "ok": true,
-      "count": 11
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_nm",
-      "ok": true,
-      "count": 4
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_nv",
-      "ok": true,
-      "count": 2
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_ny",
-      "ok": true,
-      "count": 16
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_oh",
-      "ok": true,
-      "count": 14
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_ok",
-      "ok": true,
-      "count": 4
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_or",
-      "ok": true,
-      "count": 9
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_pa",
-      "ok": true,
-      "count": 19
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_ri",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_sc",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_sd",
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_tn",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_tx",
-      "ok": true,
-      "count": 27
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_ut",
-      "ok": true,
-      "count": 5
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_va",
-      "ok": true,
-      "count": 12
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_vt",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_wa",
-      "ok": true,
-      "count": 14
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_wi",
-      "ok": true,
-      "count": 15
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_wv",
-      "ok": true,
-      "count": 11
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "aaa_wy",
-      "ok": true,
-      "count": 2
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     },
     {
       "name": "eia_gasdiesel",
