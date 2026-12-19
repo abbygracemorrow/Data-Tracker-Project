@@ -1,12 +1,129 @@
 {
-  "run_time": "2026-12-18T16:33:48Z",
+  "run_time": "2026-12-19T15:39:03Z",
   "first_run_date": "2026-11-10",
-  "days_with_success": 30,
-  "latest_date": "2026-12-18",
-  "previous_date": "2026-12-17",
-  "items": 555,
+  "days_with_success": 31,
+  "latest_date": "2026-12-19",
+  "previous_date": "2026-12-18",
+  "items": 526,
   "new_today": [],
-  "gone_today": [],
+  "gone_today": [
+    {
+      "item_id": "EIA-US",
+      "item": "United States (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-boston",
+      "item": "Boston (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-california",
+      "item": "California (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-central-atlantic-padd1b",
+      "item": "Central Atlantic (PADD1B) (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-chicago",
+      "item": "Chicago (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-cleveland",
+      "item": "Cleveland (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-colorado",
+      "item": "Colorado (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-denver",
+      "item": "Denver (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-east-coast-padd1",
+      "item": "East Coast (PADD1) (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-florida",
+      "item": "Florida (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-gulf-coast-padd3",
+      "item": "Gulf Coast (PADD3) (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-houston",
+      "item": "Houston (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-los-angeles",
+      "item": "Los Angeles (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-lower-atlantic-padd1c",
+      "item": "Lower Atlantic (PADD1C) (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-massachusetts",
+      "item": "Massachusetts (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-miami",
+      "item": "Miami (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-midwest-padd2",
+      "item": "Midwest (PADD2) (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-minnesota",
+      "item": "Minnesota (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-new-england-padd1a",
+      "item": "New England (PADD1A) (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-new-york",
+      "item": "New York (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-new-york-city",
+      "item": "New York City (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-ohio",
+      "item": "Ohio (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-rocky-mountain-padd4",
+      "item": "Rocky Mountain (PADD4) (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-san-francisco",
+      "item": "San Francisco (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-seattle",
+      "item": "Seattle (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-texas",
+      "item": "Texas (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-washington",
+      "item": "Washington (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-west-coast-less-california",
+      "item": "West Coast less California (EIA weekly)"
+    },
+    {
+      "item_id": "EIA-west-coast-padd5",
+      "item": "West Coast (PADD5) (EIA weekly)"
+    }
+  ],
   "sources": [
     {
       "name": "aaa_states",
@@ -270,8 +387,9 @@
     },
     {
       "name": "eia_gasdiesel",
-      "ok": true,
-      "count": 29
+      "ok": false,
+      "count": 0,
+      "error": "download failed: <HTTPError 403: 'Forbidden'>"
     }
   ]
 }
